@@ -1,0 +1,24 @@
+# Private raw transcripts & extraction runs (never publish)
+private/
+
+# Python virtualenvs & caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node & frontend build outputs
+node_modules/
+web/node_modules/
+web/dist/
+web/public/data/
+research/node_modules/
+research/package-lock.json
+dist/
+
+# Secrets & local handoff notes
+.env
+.env.*
+CLAUDE_TO_GEMINI_HANDOFF.md
