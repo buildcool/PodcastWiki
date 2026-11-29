@@ -1,0 +1,94 @@
+{
+  "episode_no": 567,
+  "video_id": "GhZgfEfz8og",
+  "title": "Boring Business Masterclass: ₹1000 Cr Opportunity | Asish Mohapatra | FO567 Raj Shamani",
+  "guest": "Asish Mohapatra",
+  "published_at": "2026-09-26",
+  "duration_s": 12235,
+  "pillar": "own-work",
+  "takeaways": [
+    {
+      "text": "Don't fall in love with theory—good ideas prove themselves by hitting consecutive customer milestones.",
+      "evidence": {
+        "video_id": "GhZgfEfz8og",
+        "episode_no": 567,
+        "start_seconds": 5,
+        "source_span": "A good idea is one that gets reinforced with every single milestone getting met. A bad idea is one when we are consecutively missing it.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Asish Mohapatra",
+        "recorded_on": "2026-09-26",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "The 'unglamorous middle' (SMEs and industrial supply chains) has huge profit pools because hype-chasers ignore it.",
+      "evidence": {
+        "video_id": "GhZgfEfz8og",
+        "episode_no": 567,
+        "start_seconds": 391,
+        "source_span": "we were very clear that we wanted to build for SMEs and nobody want else wanted to do it. It was the unglamorous middle.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "personal_story",
+        "speaker": "Asish Mohapatra",
+        "recorded_on": "2026-09-26",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "In low-trust Indian trade markets, reliability and credit transparency create the deepest moat.",
+      "evidence": {
+        "video_id": "GhZgfEfz8og",
+        "episode_no": 567,
+        "start_seconds": 4791,
+        "source_span": "See because when you are starting off everybody needs to trust you.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Asish Mohapatra",
+        "recorded_on": "2026-09-26",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "List 3 unglamorous supply or trust gaps in your local market where buyers already pay cash.",
+  "best_moments": [
+    {
+      "video_id": "GhZgfEfz8og",
+      "episode_no": 567,
+      "start_seconds": 5,
+      "source_span": "A good idea is one that gets reinforced with every single milestone getting met. A bad idea is one when we are consecutively missing it.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Asish Mohapatra",
+      "recorded_on": "2026-09-26",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "GhZgfEfz8og",
+      "episode_no": 567,
+      "start_seconds": 391,
+      "source_span": "we were very clear that we wanted to build for SMEs and nobody want else wanted to do it. It was the unglamorous middle.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "personal_story",
+      "speaker": "Asish Mohapatra",
+      "recorded_on": "2026-09-26",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "You want to build a profitable, cash-generative business in unglamorous B2B/MSME markets.",
+  "skip_if": "You are chasing consumer social apps or quick hype fundraising.",
+  "has_market_views": false,
+  "has_medical_content": false,
+  "fact_card_text": "FO567: A good business idea proves itself by hitting real customer milestones—not by sounding clever.",
+  "last_reviewed": "2026-11-29"
+}

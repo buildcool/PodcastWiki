@@ -1,0 +1,89 @@
+{
+  "slug": "i-feel-behind-everyone",
+  "pillar": "mind",
+  "subcategory": "Feeling behind",
+  "their_words_hinglish": "Sab mujhse aage nikal gaye — raat ko overthinking aur anxiety hoti hai",
+  "their_words_en": "I feel behind everyone my age and stuck overthinking",
+  "tags": ["#20s", "#student", "#hinglish", "#english"],
+  "tonight": {
+    "type": "scorecard",
+    "title": "Do this tonight (10 min): Separate real problems from comparison noise",
+    "inputs": [],
+    "output_template": "",
+    "scripts": [],
+    "questions": [
+      "Did your panic start right after scrolling LinkedIn, Instagram, or comparing with friends?",
+      "Are you trying to solve a vague 5-year identity crisis at 1 AM instead of one concrete step tomorrow?",
+      "Have you avoided trying publicly because you fear looking foolish if you fail?",
+      "Do you have at least 2 people who genuinely want you to win and know your real situation?",
+      "Can you name one measurable skill or habit you improved over the last 90 days?"
+    ],
+    "bands": [
+      "0-2 Yes: STEADY GROUND — Keep stacking small daily reps; ignore noisy highlight reels.",
+      "3-4 Yes: COMPARISON LOOP — Mute triggers for 7 days and move from 'what could go wrong' to one 5-second morning move.",
+      "5 Yes: OVERTHINKING SPIRAL — Stop auditing your whole life tonight. Write one 10-minute physical/career action for 9 AM tomorrow."
+    ]
+  },
+  "if_then": "When I catch myself spiralling over a friend's milestone after 10 PM, I will close social apps, write down one concrete 5-second action for tomorrow morning, and put my phone outside reach.",
+  "why_it_happens": [
+    "Public failure feels shameful, so fear keeps you watching others from the sidelines while calling it 'planning'.",
+    "There is a 5-second window between thinking and doing—if you hesitate longer than 5 seconds, your brain talks you out of moving.",
+    "Pessimism sounds smart at 2 AM, but optimists who ask 'what could go right' and get people rooting for them consistently compound."
+  ],
+  "sprint": {
+    "day1": "Write down what you want over the next 10 years—not what looks impressive to college friends—and unfollow 10 comparison accounts.",
+    "day3": "Use the 5-second rule once each morning to start the single task you have been avoiding.",
+    "day7": "Text one person who genuinely wants you to win and share one real win or ask for honest feedback."
+  },
+  "dont_use_if": [
+    {
+      "condition": "You feel persistent hopelessness, panic attacks, or thoughts of self-harm",
+      "instead": "Self-help frameworks are not crisis care. Call Tele-MANAS at 14416 (free, 24x7) or talk to a clinician right away.",
+      "is_unsafe": true
+    }
+  ],
+  "proof": [
+    {
+      "video_id": "RR2bORcvzKs",
+      "episode_no": 584,
+      "start_seconds": 1747,
+      "source_span": "There's a 5-second window between thinking and doing. It defines your whole life.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Mel Robbins",
+      "recorded_on": "2026-11-05",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "d6mAi5kHsxc",
+      "episode_no": 570,
+      "start_seconds": 0,
+      "source_span": "The people who have asked themselves what could go right have been more successful than the people who have said what could go wrong.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "personal_story",
+      "speaker": "Scott Galloway",
+      "recorded_on": "2026-10-03",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "YIszsqhLGIs",
+      "episode_no": 389,
+      "start_seconds": 470,
+      "source_span": "one thing which is very shameful today is failure. When you fail in public",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Kunal Shah",
+      "recorded_on": "2025-08-02",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "disagreements": [],
+  "fact_card_text": "Between thinking and acting there is a 5-second window. Stop auditing your whole life at 2 AM—ship one small move at 9 AM.",
+  "last_reviewed": "2026-11-29"
+}

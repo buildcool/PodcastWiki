@@ -1,0 +1,94 @@
+{
+  "episode_no": 376,
+  "video_id": "0-FUhQKe-eU",
+  "title": "Start Earning Money With AI - Free Tools & Business Ideas | Vaibhav Sisinty | FO376 Raj Shamani",
+  "guest": "Vaibhav Sisinty",
+  "published_at": "2025-07-03",
+  "duration_s": 4975,
+  "pillar": "own-work",
+  "takeaways": [
+    {
+      "text": "Stop suffering from 'skill paranoia' every 6 months—understand how AI workflows solve problems rather than memorizing tools.",
+      "evidence": {
+        "video_id": "0-FUhQKe-eU",
+        "episode_no": 376,
+        "start_seconds": 970,
+        "source_span": "This causes a lot of skill paranoia.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Vaibhav Sisinty",
+        "recorded_on": "2025-07-03",
+        "ages_fast": true,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Product and business judgment—knowing *what* to build for a real buyer—becomes more valuable as coding gets cheaper.",
+      "evidence": {
+        "video_id": "0-FUhQKe-eU",
+        "episode_no": 376,
+        "start_seconds": 531,
+        "source_span": "Because they have solid business sense. I know what to make.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Vaibhav Sisinty",
+        "recorded_on": "2025-07-03",
+        "ages_fast": true,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Non-coders can build working prototypes by screen-sharing live with AI assistants step by step.",
+      "evidence": {
+        "video_id": "0-FUhQKe-eU",
+        "episode_no": 376,
+        "start_seconds": 3202,
+        "source_span": "So I Can Share My Screen with Google AI Studio and I can literally",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Vaibhav Sisinty",
+        "recorded_on": "2025-07-03",
+        "ages_fast": true,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "Pick one workflow for a local small business and prototype an automated fix using free AI tools.",
+  "best_moments": [
+    {
+      "video_id": "0-FUhQKe-eU",
+      "episode_no": 376,
+      "start_seconds": 970,
+      "source_span": "This causes a lot of skill paranoia.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Vaibhav Sisinty",
+      "recorded_on": "2025-07-03",
+      "ages_fast": true,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "0-FUhQKe-eU",
+      "episode_no": 376,
+      "start_seconds": 531,
+      "source_span": "Because they have solid business sense. I know what to make.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Vaibhav Sisinty",
+      "recorded_on": "2025-07-03",
+      "ages_fast": true,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "You are overwhelmed by constant new AI tools and want a structured path to earn using AI.",
+  "skip_if": "You are an experienced ML engineer building foundation models from scratch.",
+  "has_market_views": true,
+  "has_medical_content": false,
+  "fact_card_text": "FO376: Stop chasing every new AI tool in panic ('skill paranoia'). Solve one boring SME bottleneck with AI.",
+  "last_reviewed": "2026-11-29"
+}

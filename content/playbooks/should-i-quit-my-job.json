@@ -1,0 +1,81 @@
+{
+  "slug": "should-i-quit-my-job",
+  "pillar": "career",
+  "subcategory": "Stuck or switching",
+  "their_words_hinglish": "Naukri chhodun ya nahi? Growth ruk gayi hai par darr lagta hai",
+  "their_words_en": "Should I quit my job when I feel stuck or not growing?",
+  "tags": ["#corporate", "#20s", "#hinglish", "#english"],
+  "tonight": {
+    "type": "scorecard",
+    "title": "Do this tonight (10 min): 6-question stay, prepare, or quit check",
+    "inputs": [],
+    "output_template": "",
+    "scripts": [],
+    "questions": [
+      "Have you stopped learning any transferable skill in the last 6 months?",
+      "Do you have at least 6 months of essential living expenses saved in cash?",
+      "Have you had one honest conversation with your manager about growth or scope?",
+      "Are you leaving toward a clear next skill/offer—not just running away from a bad Monday?",
+      "Have you talked to at least 2 people already working in the role or field you want next?",
+      "If you stay 12 more months doing the same work, will your market value drop?"
+    ],
+    "bands": [
+      "0-2 Yes: STAY & FIX — Don't rage-quit yet. Take cross-functional ownership and test your next move on weekends.",
+      "3-4 Yes: PREPARE 90-DAY EXIT — Build runway, ship one public project or interview loop while still drawing salary.",
+      "5-6 Yes: MOVE DECISIVELY — Your runway and pull factor are real. Set a firm exit date and execute cleanly."
+    ]
+  },
+  "if_then": "When I feel the urge to resign at 1 AM after a bad day, I will sleep on it and schedule two informational calls in my target role first.",
+  "why_it_happens": [
+    "People overthink career moves like rigid waterfall plans instead of testing small experiments quickly.",
+    "Being technically skilled without learning distribution, communication, or ownership stalls growth in middle management.",
+    "'Follow your passion' blindly pushes people to quit before validating what actually pays or builds leverage."
+  ],
+  "sprint": {
+    "day1": "Complete the scorecard and write down your exact monthly burn so fear turns into a real runway number.",
+    "day3": "Message 3 people in the role or domain you want next and ask one specific question about their day-to-day work.",
+    "day7": "Pick one skill gap holding you back and ship one tangible proof-of-work artifact before making a resignation move."
+  },
+  "dont_use_if": [
+    {
+      "condition": "Your workplace involves harassment, abuse, or physical/mental danger",
+      "instead": "Your safety comes first—do not wait for a 6-month runway if you are unsafe. Check our safety helplines if needed.",
+      "is_unsafe": true
+    },
+    {
+      "condition": "You have dependents and zero emergency buffer",
+      "instead": "Never resign without a signed offer or at least 6 months of family expenses secured."
+    }
+  ],
+  "proof": [
+    {
+      "video_id": "XwawXRaNfzM",
+      "episode_no": 558,
+      "start_seconds": 771,
+      "source_span": "One, he didn't overthink. There are five things which I observe all the time.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Sauvik Banerjjee",
+      "recorded_on": "2026-09-05",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "5UTkieEX-bA",
+      "episode_no": 540,
+      "start_seconds": 3269,
+      "source_span": "I think that's terrible, terrible advice for two reasons.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Alok Sama",
+      "recorded_on": "2026-07-25",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "disagreements": [],
+  "fact_card_text": "Don't quit at 2 AM out of frustration. Build 6 months runway and test your next move while still paid.",
+  "last_reviewed": "2026-11-29"
+}

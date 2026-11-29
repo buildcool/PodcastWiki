@@ -1,0 +1,94 @@
+{
+  "episode_no": 540,
+  "video_id": "5UTkieEX-bA",
+  "title": "Money Trap: Why More Money Won’t Make You Rich & How to Escape | Alok Sama | FO540 Raj Shamani",
+  "guest": "Alok Sama",
+  "published_at": "2026-07-25",
+  "duration_s": 4495,
+  "pillar": "money",
+  "takeaways": [
+    {
+      "text": "The money trap happens because your target 'enough' number shifts higher the moment you reach it.",
+      "evidence": {
+        "video_id": "5UTkieEX-bA",
+        "episode_no": 540,
+        "start_seconds": 3502,
+        "source_span": "even if you have a number in mind, I guarantee you when you get there, the number will change",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "personal_story",
+        "speaker": "Alok Sama",
+        "recorded_on": "2026-07-25",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "'Follow your passion' blindly is poor career advice if it ignores market craft and financial reality.",
+      "evidence": {
+        "video_id": "5UTkieEX-bA",
+        "episode_no": 540,
+        "start_seconds": 3269,
+        "source_span": "I think that's terrible, terrible advice for two reasons.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Alok Sama",
+        "recorded_on": "2026-07-25",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Chasing money at the cost of sleep and health silently erodes the very life wealth is meant to protect.",
+      "evidence": {
+        "video_id": "5UTkieEX-bA",
+        "episode_no": 540,
+        "start_seconds": 3648,
+        "source_span": "why you letting work or relationship or drugs or substance abuse or alcohol taking over your body",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "personal_story",
+        "speaker": "Alok Sama",
+        "recorded_on": "2026-07-25",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "Define your actual monthly freedom cost before chasing the next status upgrade.",
+  "best_moments": [
+    {
+      "video_id": "5UTkieEX-bA",
+      "episode_no": 540,
+      "start_seconds": 3502,
+      "source_span": "even if you have a number in mind, I guarantee you when you get there, the number will change",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "personal_story",
+      "speaker": "Alok Sama",
+      "recorded_on": "2026-07-25",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "5UTkieEX-bA",
+      "episode_no": 540,
+      "start_seconds": 3269,
+      "source_span": "I think that's terrible, terrible advice for two reasons.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Alok Sama",
+      "recorded_on": "2026-07-25",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "You chase higher paychecks thinking a magic rupee figure will finally make you feel rich and free.",
+  "skip_if": "You want step-by-step mutual fund or tax-saving instructions.",
+  "has_market_views": true,
+  "has_medical_content": false,
+  "fact_card_text": "FO540: Whenever you hit your target net-worth number, the number quietly moves up unless you define 'enough'.",
+  "last_reviewed": "2026-11-29"
+}

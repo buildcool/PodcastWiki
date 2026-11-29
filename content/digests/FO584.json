@@ -1,0 +1,94 @@
+{
+  "episode_no": 584,
+  "video_id": "RR2bORcvzKs",
+  "title": "How To Make The Next 10 Years The Best Years Of Your Life | Mel Robbins | FO584 Raj Shamani",
+  "guest": "Mel Robbins",
+  "published_at": "2026-11-05",
+  "duration_s": 6190,
+  "pillar": "mind",
+  "takeaways": [
+    {
+      "text": "You only have a 5-second window between an impulse to act and your brain talking you out of it.",
+      "evidence": {
+        "video_id": "RR2bORcvzKs",
+        "episode_no": 584,
+        "start_seconds": 1751,
+        "source_span": "There's a 5-second window between thinking and doing. It defines your whole life.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Mel Robbins",
+        "recorded_on": "2026-11-05",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Defining what you genuinely want over a 10-year horizon stops comparison panic in the short term.",
+      "evidence": {
+        "video_id": "RR2bORcvzKs",
+        "episode_no": 584,
+        "start_seconds": 0,
+        "source_span": "you will be startled at what you can accomplish in 10 years if you define what you want",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Mel Robbins",
+        "recorded_on": "2026-11-05",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Knowing you want to change isn't enough—self-awareness must translate into one small physical move daily.",
+      "evidence": {
+        "video_id": "RR2bORcvzKs",
+        "episode_no": 584,
+        "start_seconds": 1191,
+        "source_span": "A lot of people know that they want to change their life. They have this intention.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Mel Robbins",
+        "recorded_on": "2026-11-05",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "Write one concrete 10-year direction on paper and execute the very first 5-second step tomorrow morning.",
+  "best_moments": [
+    {
+      "video_id": "RR2bORcvzKs",
+      "episode_no": 584,
+      "start_seconds": 1751,
+      "source_span": "There's a 5-second window between thinking and doing. It defines your whole life.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Mel Robbins",
+      "recorded_on": "2026-11-05",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "RR2bORcvzKs",
+      "episode_no": 584,
+      "start_seconds": 0,
+      "source_span": "you will be startled at what you can accomplish in 10 years if you define what you want",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Mel Robbins",
+      "recorded_on": "2026-11-05",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "You feel behind in life, overthink every move, or procrastinate on changes you already know you need.",
+  "skip_if": "You want tactical investing or technical career guidance.",
+  "has_market_views": false,
+  "has_medical_content": false,
+  "fact_card_text": "FO584: There is a 5-second window between thinking and doing. Hesitate past 5 seconds and your brain kills action.",
+  "last_reviewed": "2026-11-29"
+}

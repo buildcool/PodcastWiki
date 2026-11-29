@@ -1,0 +1,40 @@
+{
+  "crisis_patterns": [
+    "suicid",
+    "khudkushi",
+    "atmahatya",
+    "marna chahta",
+    "marna chahti",
+    "mar jaun",
+    "jine ka man nahi",
+    "jina nahi",
+    "jeene ka mann nahi",
+    "kill myself",
+    "end my life",
+    "want to die"
+  ],
+  "helplines": [
+    {
+      "name": "Tele-MANAS (Govt. of India Mental Health Helpline)",
+      "number": "14416 / 1-800-891-4416",
+      "hours": "24x7, free, multilingual",
+      "notes": "Free confidential mental health support in Hindi, English, and regional languages.",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "name": "Emergency Response Support System",
+      "number": "112",
+      "hours": "24x7, pan-India",
+      "notes": "Immediate police, medical, or physical safety emergency.",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "name": "Women's Helpline",
+      "number": "181",
+      "hours": "24x7, pan-India",
+      "notes": "Support for women facing domestic violence, harassment, or unsafe situations.",
+      "verified_on": "2026-11-29"
+    }
+  ],
+  "disclaimer": "If you are in immediate danger or feeling overwhelmed to the point of self-harm, please reach out to a trained human right now. Podcast summaries are not medical or crisis care."
+}

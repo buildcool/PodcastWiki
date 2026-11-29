@@ -1,0 +1,94 @@
+{
+  "episode_no": 403,
+  "video_id": "fHBR1j1kJ1I",
+  "title": "Billionaire’s Brain vs Your Brain: Morning Routine, Focus & Addiction | Dr Sweta | FO403 Raj Shamani",
+  "guest": "Dr Sweta",
+  "published_at": "2025-09-02",
+  "duration_s": 6309,
+  "pillar": "mind",
+  "takeaways": [
+    {
+      "text": "Checking phone notifications right after waking up immediately puts your brain into reactive stress mode.",
+      "evidence": {
+        "video_id": "fHBR1j1kJ1I",
+        "episode_no": 403,
+        "start_seconds": 546,
+        "source_span": "उठते से ही द फर्स्ट थिंग आई डू इज मैं मेरा फोन चेक करता हूं।",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "personal_story",
+        "speaker": "Dr Sweta",
+        "recorded_on": "2025-09-02",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "A simple morning framework (MOVERS: meditation, breathwork, visualization, exercise, positive reading, journaling) anchors focus.",
+      "evidence": {
+        "video_id": "fHBR1j1kJ1I",
+        "episode_no": 403,
+        "start_seconds": 346,
+        "source_span": "एम फॉर मेडिटेशन ओ फॉर ऑक्सीजनेशन ब्रेथ वर्क वी फॉर विजुअलाइजेशन",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "practitioner",
+        "speaker": "Dr Sweta",
+        "recorded_on": "2025-09-02",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Training executive focus in the prefrontal cortex separates deliberate builders from reactive scrollers.",
+      "evidence": {
+        "video_id": "fHBR1j1kJ1I",
+        "episode_no": 403,
+        "start_seconds": 885,
+        "source_span": "द पर्सन हु इज एबल टू हैक द पावर ऑफ दैट फ्रंटल कॉर्टेक्स",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "contested",
+        "speaker": "Dr Sweta",
+        "recorded_on": "2025-09-02",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "Keep your phone untouched for the first 20 minutes after waking up tomorrow—hydrate, breathe, and move first.",
+  "best_moments": [
+    {
+      "video_id": "fHBR1j1kJ1I",
+      "episode_no": 403,
+      "start_seconds": 546,
+      "source_span": "उठते से ही द फर्स्ट थिंग आई डू इज मैं मेरा फोन चेक करता हूं।",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "personal_story",
+      "speaker": "Dr Sweta",
+      "recorded_on": "2025-09-02",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "fHBR1j1kJ1I",
+      "episode_no": 403,
+      "start_seconds": 346,
+      "source_span": "एम फॉर मेडिटेशन ओ फॉर ऑक्सीजनेशन ब्रेथ वर्क वी फॉर विजुअलाइजेशन",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "practitioner",
+      "speaker": "Dr Sweta",
+      "recorded_on": "2025-09-02",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "You check your phone immediately on waking and want a simple brain-priming morning structure.",
+  "skip_if": "You expect neuroscience jargon-free clinical diagnosis (treat brainwave analogies lightly).",
+  "has_market_views": false,
+  "has_medical_content": true,
+  "fact_card_text": "FO403: Checking notifications the second you wake up hands your morning focus to everyone else's agenda.",
+  "last_reviewed": "2026-11-29"
+}

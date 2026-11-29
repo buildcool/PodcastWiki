@@ -1,0 +1,98 @@
+{
+  "slug": "start-with-zero-capital",
+  "pillar": "own-work",
+  "subcategory": "Start with zero capital",
+  "their_words_hinglish": "Bina paise ke apna kaam kaise shuru karun? Pehla customer kahan se laaun?",
+  "their_words_en": "How do I start earning on my own with zero capital?",
+  "tags": ["#20s", "#founder", "#student", "#hinglish", "#english"],
+  "tonight": {
+    "type": "fill_script",
+    "title": "Do this tonight (10 min): Message 5 businesses with a specific pain fix",
+    "inputs": [
+      {
+        "id": "prospect",
+        "label": "Who you are messaging (e.g., clinic, local brand, founder)",
+        "kind": "text",
+        "placeholder": "D2C brand founder / local clinic",
+        "default_value": "founder"
+      },
+      {
+        "id": "pain_observed",
+        "label": "Specific broken thing you spotted for them",
+        "kind": "text",
+        "placeholder": "your Google Business listing has 14 unanswered reviews and no WhatsApp booking link",
+        "default_value": "your onboarding flow loses mobile visitors before the callback form"
+      },
+      {
+        "id": "small_offer",
+        "label": "Small paid/pilot fix you can deliver in 72 hours",
+        "kind": "text",
+        "placeholder": "fix it in 48 hours for a ₹3,000 flat pilot",
+        "default_value": "ship a working fix in 48 hours on a small fixed pilot"
+      }
+    ],
+    "output_template": "",
+    "scripts": [
+      {
+        "tone": "polite",
+        "label": "Polite (problem-first outreach)",
+        "template": "Hi — quick note for a busy {prospect}: I noticed {pain_observed}. I'd love to {small_offer} so you can test the impact with zero long-term lock-in. Open to a 5-minute look?"
+      },
+      {
+        "tone": "firm",
+        "label": "Firm (direct outcome pitch)",
+        "template": "Hi — I audited your setup and spotted one clear leak: {pain_observed}. I can {small_offer}—you pay only when you approve the live result. Want me to send the 2-step plan?"
+      }
+    ],
+    "questions": [],
+    "bands": []
+  },
+  "if_then": "When I think of a business idea, I will talk to 5 real buyers before buying a domain, logo, or inventory.",
+  "why_it_happens": [
+    "Most beginners build an unglamorous-free 'dream app' in isolation instead of solving boring trust or supply gaps where real buyers already spend money.",
+    "You never know if an idea is good on paper—a good idea proves itself by hitting consecutive customer milestones.",
+    "Describing the customer's problem better than they can sells faster than pitching features."
+  ],
+  "sprint": {
+    "day1": "Pick one unglamorous problem around local SMEs or creators and send the script above to 5 real buyers.",
+    "day3": "Deliver one tiny paid or measurable fix using skills and free AI tools you already have.",
+    "day7": "Review milestone #1: did someone pay or commit? Double down on what converted, drop what got polite silence."
+  },
+  "dont_use_if": [
+    {
+      "condition": "You are tempted to take personal loans or credit-card debt to buy inventory before your first 5 paying customers",
+      "instead": "Sell a service or pre-order pilot first. Never borrow money to test an unproven idea."
+    }
+  ],
+  "proof": [
+    {
+      "video_id": "GhZgfEfz8og",
+      "episode_no": 567,
+      "start_seconds": 5,
+      "source_span": "A good idea is one that gets reinforced with every single milestone getting met. A bad idea is one when we are consecutively missing it.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Asish Mohapatra",
+      "recorded_on": "2026-09-26",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "YMTJw1G3yOM",
+      "episode_no": 549,
+      "start_seconds": 2496,
+      "source_span": "The best way to sell to anyone is to just tell them a problem in a better way.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Mark Bowden",
+      "recorded_on": "2026-08-15",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "disagreements": [],
+  "fact_card_text": "You don't need ₹10 lakh or a fancy logo to start. Spot a boring trust gap and sell one fix to one real buyer first.",
+  "last_reviewed": "2026-11-29"
+}
