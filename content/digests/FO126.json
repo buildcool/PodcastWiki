@@ -1,0 +1,94 @@
+{
+  "episode_no": 126,
+  "video_id": "gndV_d_Q1SE",
+  "title": "EXPOSING Food Items You Consume Daily - @Foodpharmer On Controversy & Scams | FO126 Raj Shamani",
+  "guest": "Revant Himatsingka (FoodPharmer)",
+  "published_at": "2023-09-23",
+  "duration_s": 2700,
+  "pillar": "health",
+  "takeaways": [
+    {
+      "text": "Front-of-pack hero claims can hide tiny percentages—one 'cashew almond' biscuit listed just 1.4% almond and 0.4% cashew on the back.",
+      "evidence": {
+        "video_id": "gndV_d_Q1SE",
+        "episode_no": 126,
+        "start_seconds": 680,
+        "source_span": "आलमंड 1.4% एंड कैशू 0.4% और ये उन्होंने लिखा है। मैं कुछ अपने मन से नहीं बोल रहा हूं।",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "practitioner",
+        "speaker": "Revant Himatsingka (FoodPharmer)",
+        "recorded_on": "2023-09-23",
+        "ages_fast": true,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Vague front buzzwords like 'Immunity' are broad marketing hooks rather than clear nutritional proof.",
+      "evidence": {
+        "video_id": "gndV_d_Q1SE",
+        "episode_no": 126,
+        "start_seconds": 981,
+        "source_span": "इज़ इम्यूनिटी इज़ सच अ ब्रॉड थिंग। मतलब उसमें बहुत हजारों लाइक यू नो मेनी विटामिनस एंड मिनरल्स यू नीड।",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "practitioner",
+        "speaker": "Revant Himatsingka (FoodPharmer)",
+        "recorded_on": "2023-09-23",
+        "ages_fast": true,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Brands may highlight 'no palm oil' on one product while still using palm oil heavily across sister snacks.",
+      "evidence": {
+        "video_id": "gndV_d_Q1SE",
+        "episode_no": 126,
+        "start_seconds": 1152,
+        "source_span": "हम लोग प्रमोट कर रहे हैं एज नो पाम ऑइल। बट उनका ही जो चिप्स कैटेगरी है उसमें से पाम ऑइल है।",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "practitioner",
+        "speaker": "Revant Himatsingka (FoodPharmer)",
+        "recorded_on": "2023-09-23",
+        "ages_fast": true,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "Flip 3 packaged snacks in your kitchen tonight and check the percentage of the front-label hero ingredient.",
+  "best_moments": [
+    {
+      "video_id": "gndV_d_Q1SE",
+      "episode_no": 126,
+      "start_seconds": 680,
+      "source_span": "आलमंड 1.4% एंड कैशू 0.4% और ये उन्होंने लिखा है। मैं कुछ अपने मन से नहीं बोल रहा हूं।",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "practitioner",
+      "speaker": "Revant Himatsingka (FoodPharmer)",
+      "recorded_on": "2023-09-23",
+      "ages_fast": true,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "gndV_d_Q1SE",
+      "episode_no": 126,
+      "start_seconds": 981,
+      "source_span": "इज़ इम्यूनिटी इज़ सच अ ब्रॉड थिंग। मतलब उसमें बहुत हजारों लाइक यू नो मेनी विटामिनस एंड मिनरल्स यू नीड।",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "practitioner",
+      "speaker": "Revant Himatsingka (FoodPharmer)",
+      "recorded_on": "2023-09-23",
+      "ages_fast": true,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "You buy 'healthy', 'whole-wheat', or 'immunity' packaged foods for your home or kids.",
+  "skip_if": "You already cook whole foods exclusively and never buy packaged snacks.",
+  "has_market_views": false,
+  "has_medical_content": true,
+  "fact_card_text": "FO126: 'Cashew almond' cookies had 1.4% almond & 0.4% cashew on the back label. Always flip the pack.",
+  "last_reviewed": "2026-11-29"
+}

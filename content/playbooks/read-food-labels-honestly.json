@@ -1,0 +1,75 @@
+{
+  "slug": "read-food-labels-honestly",
+  "pillar": "health",
+  "subcategory": "Energy & food labels",
+  "their_words_hinglish": "Packaged food healthy hai ya marketing trap? Din bhar thakaan kyun rehti hai?",
+  "their_words_en": "How do I spot misleading food labels and protect daily energy?",
+  "tags": ["#student", "#20s", "#hinglish", "#english"],
+  "tonight": {
+    "type": "scorecard",
+    "title": "Do this tonight (10 min): Kitchen & packaged snack label check",
+    "inputs": [],
+    "output_template": "",
+    "scripts": [],
+    "questions": [
+      "Flip 3 packaged snacks in your kitchen: is sugar, maida (refined wheat flour), or palm oil in the first 3 ingredients?",
+      "Does a 'cashew/almond' or 'multigrain/whole-wheat' pack actually list under 5% of the hero ingredient on the back?",
+      "Does the front claim vague buzzwords like 'Immunity' or 'Low Fat' while hiding high added sugar?",
+      "Do you skip screen-free rest breaks during work and wonder why afternoon brain fog hits?",
+      "Do you keep your phone next to your pillow at night?"
+    ],
+    "bands": [
+      "0-1 Yes: SHARP HABITS — Keep reading the back ingredient list and protecting real breaks.",
+      "2-3 Yes: MARKETING TRAP — Swap your #1 misleading daily snack this week and keep real rest breaks screen-free.",
+      "4-5 Yes: ENERGY DRAIN — Front-of-pack labels and late screens are quietly wrecking your energy. Audit your next grocery cart."
+    ]
+  },
+  "if_then": "When I pick up any packaged snack at the store with 'healthy', 'whole wheat', or 'immunity' on the front, I will flip the pack and read the ingredient percentages before putting it in my basket.",
+  "why_it_happens": [
+    "Front-of-pack marketing highlights tiny hero ingredients (e.g., 1.4% almond, 0.4% cashew) while the bulk is cheap flour, sugar, or oil.",
+    "Vague claims like 'immunity' are broad marketing hooks—they rarely match the actual nutrition panel on the back.",
+    "Real daily energy also depends on real, non-scrolling cognitive breaks rather than working nonstop or resting on Reels."
+  ],
+  "sprint": {
+    "day1": "Flip every packaged biscuit, bar, and drink in your kitchen today and inspect the first 3 ingredients.",
+    "day3": "Swap one daily sugar-heavy snack for plain whole food (fruits, nuts, curd, or homemade options).",
+    "day7": "Take one 10-minute screen-free break mid-afternoon every workday this week and track energy at 5 PM."
+  },
+  "dont_use_if": [
+    {
+      "condition": "You are pregnant, diabetic, on prescription medication, or under 18",
+      "instead": "See a doctor or registered dietitian before changing your diet, fasting routine, or supplements."
+    }
+  ],
+  "proof": [
+    {
+      "video_id": "gndV_d_Q1SE",
+      "episode_no": 126,
+      "start_seconds": 680,
+      "source_span": "आलमंड 1.4% एंड कैशू 0.4% और ये उन्होंने लिखा है। मैं कुछ अपने मन से नहीं बोल रहा हूं। यह उनके ही पैकेज में है।",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "practitioner",
+      "speaker": "Revant Himatsingka (FoodPharmer)",
+      "recorded_on": "2023-09-23",
+      "ages_fast": true,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "4Vz6L8B73i4",
+      "episode_no": 559,
+      "start_seconds": 2533,
+      "source_span": "a paper published in Nature. world's like premier science journal 2024 that actually measured the effectiveness of different kinds of breaks.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "research",
+      "speaker": "Dr Sahar Yousef",
+      "recorded_on": "2026-09-08",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "disagreements": [],
+  "fact_card_text": "FO126: 'Cashew almond' cookies had 1.4% almond & 0.4% cashew on the back label. Always flip the pack before buying.",
+  "last_reviewed": "2026-11-29"
+}

@@ -1,0 +1,94 @@
+{
+  "episode_no": 570,
+  "video_id": "d6mAi5kHsxc",
+  "title": "How To Escape A Dark Place, Beat Anxiety & Take Back Control | Scott Galloway | FO570 Raj Shamani",
+  "guest": "Scott Galloway",
+  "published_at": "2026-10-03",
+  "duration_s": 6011,
+  "pillar": "mind",
+  "takeaways": [
+    {
+      "text": "Optimists who ask 'what could go right' outbuild pessimists who sound intellectual predicting failure.",
+      "evidence": {
+        "video_id": "d6mAi5kHsxc",
+        "episode_no": 570,
+        "start_seconds": 0,
+        "source_span": "The people who have asked themselves what could go right have been more successful than the people who have said what could go wrong.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "personal_story",
+        "speaker": "Scott Galloway",
+        "recorded_on": "2026-10-03",
+        "ages_fast": true,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Real career leverage comes from having a room full of people who quietly want you to win and vouch for you.",
+      "evidence": {
+        "video_id": "d6mAi5kHsxc",
+        "episode_no": 570,
+        "start_seconds": 3337,
+        "source_span": "if you want to win you should have a lot of people who want you to win.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Scott Galloway",
+        "recorded_on": "2026-10-03",
+        "ages_fast": true,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Pundits have a structural bias to catastrophize because fear gets clicks faster than steady data.",
+      "evidence": {
+        "video_id": "d6mAi5kHsxc",
+        "episode_no": 570,
+        "start_seconds": 4256,
+        "source_span": "if you think of yourself as a thought leader or someone who talks about these issues, there's a bias. And the bias is to catastrophize.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Scott Galloway",
+        "recorded_on": "2026-10-03",
+        "ages_fast": true,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "Build a 'reputation + goodwill' habit: help one peer win this week with zero expectation.",
+  "best_moments": [
+    {
+      "video_id": "d6mAi5kHsxc",
+      "episode_no": 570,
+      "start_seconds": 0,
+      "source_span": "The people who have asked themselves what could go right have been more successful than the people who have said what could go wrong.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "personal_story",
+      "speaker": "Scott Galloway",
+      "recorded_on": "2026-10-03",
+      "ages_fast": true,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "d6mAi5kHsxc",
+      "episode_no": 570,
+      "start_seconds": 3337,
+      "source_span": "if you want to win you should have a lot of people who want you to win.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Scott Galloway",
+      "recorded_on": "2026-10-03",
+      "ages_fast": true,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "Economic anxiety or social media doom makes you feel like your generation has zero shot.",
+  "skip_if": "You want India-specific tax or personal finance spreadsheets.",
+  "has_market_views": true,
+  "has_medical_content": false,
+  "fact_card_text": "FO570: Optimists asking 'what could go right' consistently outperform smart-sounding pessimists.",
+  "last_reviewed": "2026-11-29"
+}

@@ -1,0 +1,94 @@
+{
+  "episode_no": 549,
+  "video_id": "YMTJw1G3yOM",
+  "title": "Habits That Make People Dislike You ! The 4 Boxes You're Put In | Mark Bowden | FO549 Raj Shamani",
+  "guest": "Mark Bowden",
+  "published_at": "2026-08-15",
+  "duration_s": 9481,
+  "pillar": "work-people",
+  "takeaways": [
+    {
+      "text": "Calm, predictable body language puts others' threat radar down instantly and earns respect in a room.",
+      "evidence": {
+        "video_id": "YMTJw1G3yOM",
+        "episode_no": 549,
+        "start_seconds": 6,
+        "source_span": "predictable behaviors in that you'll see I'm symmetrical. I keep on nodding my head.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Mark Bowden",
+        "recorded_on": "2026-08-15",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Keeping your hands visible gives listeners clean subconscious safety signals ('nothing hidden to harm you').",
+      "evidence": {
+        "video_id": "YMTJw1G3yOM",
+        "episode_no": 549,
+        "start_seconds": 745,
+        "source_span": "you can often see my hands all the time. And this is giving you really sufficient data. Nothing in my hands.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Mark Bowden",
+        "recorded_on": "2026-08-15",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "The most reliable way to sell or persuade is describing the other person's problem better than they can.",
+      "evidence": {
+        "video_id": "YMTJw1G3yOM",
+        "episode_no": 549,
+        "start_seconds": 2496,
+        "source_span": "The best way to sell to anyone is to just tell them a problem in a better way.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Mark Bowden",
+        "recorded_on": "2026-08-15",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "In your next conversation, keep hands visible at waist-to-chest height and explain the other person's problem clearly first.",
+  "best_moments": [
+    {
+      "video_id": "YMTJw1G3yOM",
+      "episode_no": 549,
+      "start_seconds": 6,
+      "source_span": "predictable behaviors in that you'll see I'm symmetrical. I keep on nodding my head.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Mark Bowden",
+      "recorded_on": "2026-08-15",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "YMTJw1G3yOM",
+      "episode_no": 549,
+      "start_seconds": 745,
+      "source_span": "you can often see my hands all the time. And this is giving you really sufficient data. Nothing in my hands.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Mark Bowden",
+      "recorded_on": "2026-08-15",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "You feel awkward entering rooms, networking at events, or pitching your ideas calmly.",
+  "skip_if": "You already have formal executive presence coaching.",
+  "has_market_views": false,
+  "has_medical_content": false,
+  "fact_card_text": "FO549: People trust predictable movement and visible hands. To sell or persuade, describe their problem better than they can.",
+  "last_reviewed": "2026-11-29"
+}

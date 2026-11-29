@@ -1,0 +1,105 @@
+{
+  "slug": "people-talk-over-me",
+  "pillar": "work-people",
+  "subcategory": "Ignored or talked over",
+  "their_words_hinglish": "Meeting mein log meri baat nahi sunte — invisible feel hota hai",
+  "their_words_en": "People talk over me or ignore me in rooms",
+  "tags": ["#20s", "#corporate", "#student", "#english", "#hinglish"],
+  "tonight": {
+    "type": "fill_script",
+    "title": "Do this tonight (10 min): Prepare your room-command opener",
+    "inputs": [
+      {
+        "id": "person_name",
+        "label": "Person or group name",
+        "kind": "text",
+        "placeholder": "Rohan / team",
+        "default_value": "team"
+      },
+      {
+        "id": "core_point",
+        "label": "Your 1-sentence bottom-line point",
+        "kind": "text",
+        "placeholder": "our checkout drop-off comes from step 2, not pricing",
+        "default_value": "we can cut launch delay by two weeks if we freeze scope today"
+      }
+    ],
+    "output_template": "",
+    "scripts": [
+      {
+        "tone": "polite",
+        "label": "Polite (reclaim the floor calmly)",
+        "template": "Thanks {person_name}—let me finish that thought in 20 seconds so we have the full picture: {core_point}."
+      },
+      {
+        "tone": "firm",
+        "label": "Firm (lead with conclusion, visible hands)",
+        "template": "Hold on a second, {person_name}. Let's align on the key risk first: {core_point}. Happy to discuss details right after."
+      }
+    ],
+    "questions": [],
+    "bands": []
+  },
+  "if_then": "When I enter a group call or meeting this week, I will speak within the first 5 minutes with calm posture, visible hands, and a 1-line conclusion first.",
+  "why_it_happens": [
+    "Playing small with vocal volume and shrunk posture signals low certainty before you finish a sentence.",
+    "Unpredictable fidgeting makes listeners subconsciously uneasy—calm, predictable body language builds instant trust.",
+    "Chasing short-term likability ('making jokes to fit in') trades away long-term respect."
+  ],
+  "sprint": {
+    "day1": "Record yourself speaking for 60 seconds on your phone—watch with sound off (check posture/hands) then listen with screen off (check pace/pauses).",
+    "day3": "Speak within the first 5 minutes of one meeting using the 1-line conclusion opener above.",
+    "day7": "Practice 10 minutes of active listening ('last word, last letter' attention) in one 1:1 conversation."
+  },
+  "dont_use_if": [
+    {
+      "condition": "You are in a hostile or abusive personal environment where speaking back risks retaliation",
+      "instead": "Prioritize physical and emotional safety first, document incidents privately, and check our safety helplines.",
+      "is_unsafe": true
+    }
+  ],
+  "proof": [
+    {
+      "video_id": "BgeNDG5jD60",
+      "episode_no": 588,
+      "start_seconds": 3311,
+      "source_span": "when it comes to posture your posture introduces you before you introduce yourself",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Vinh Giang",
+      "recorded_on": "2026-11-14",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "YMTJw1G3yOM",
+      "episode_no": 549,
+      "start_seconds": 745,
+      "source_span": "you can often see my hands all the time. And this is giving you really sufficient data. Nothing in my hands.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Mark Bowden",
+      "recorded_on": "2026-08-15",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "YIszsqhLGIs",
+      "episode_no": 389,
+      "start_seconds": 2390,
+      "source_span": "respect is a long-term behavior, like is a short-term behavior",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Kunal Shah",
+      "recorded_on": "2025-08-02",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "disagreements": [],
+  "fact_card_text": "Your posture and vocal presence introduce you before your words do. Lead with your bottom line and keep hands visible.",
+  "last_reviewed": "2026-11-29"
+}

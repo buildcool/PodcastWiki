@@ -1,0 +1,94 @@
+{
+  "episode_no": 541,
+  "video_id": "t8sS6Lk3cYo",
+  "title": "Psychiatrist Explains: Psychology Behind Cheating & Choosing Wrong Partner |Dr. K |FO541 Raj Shamani",
+  "guest": "Dr. K (Alok Kanojia)",
+  "published_at": "2026-07-28",
+  "duration_s": 7649,
+  "pillar": "relationships",
+  "takeaways": [
+    {
+      "text": "Choosing partners purely on instant physical or emotional attraction often repeats unresolved patterns.",
+      "evidence": {
+        "video_id": "t8sS6Lk3cYo",
+        "episode_no": 541,
+        "start_seconds": 1590,
+        "source_span": "one of the stupidest things right now is that people date people they're attracted to.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Dr. K (Alok Kanojia)",
+        "recorded_on": "2026-07-28",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Dating-app profiles optimize for instant surface dopamine, not the qualities that sustain real partnerships.",
+      "evidence": {
+        "video_id": "t8sS6Lk3cYo",
+        "episode_no": 541,
+        "start_seconds": 1960,
+        "source_span": "The dating apps can't select for the things that result in relationships.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Dr. K (Alok Kanojia)",
+        "recorded_on": "2026-07-28",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Shared emotional experiences—not constant phone texting—drive real bonding.",
+      "evidence": {
+        "video_id": "t8sS6Lk3cYo",
+        "episode_no": 541,
+        "start_seconds": 2540,
+        "source_span": "you know why like people don't fall in love anymore? Because we use cell phones.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Dr. K (Alok Kanojia)",
+        "recorded_on": "2026-07-28",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "Write down the pattern shared by your last 2–3 crushes/partners and separate familiar chemistry from long-term values.",
+  "best_moments": [
+    {
+      "video_id": "t8sS6Lk3cYo",
+      "episode_no": 541,
+      "start_seconds": 1590,
+      "source_span": "one of the stupidest things right now is that people date people they're attracted to.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Dr. K (Alok Kanojia)",
+      "recorded_on": "2026-07-28",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "t8sS6Lk3cYo",
+      "episode_no": 541,
+      "start_seconds": 1960,
+      "source_span": "The dating apps can't select for the things that result in relationships.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Dr. K (Alok Kanojia)",
+      "recorded_on": "2026-07-28",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "You keep repeating the same painful relationship pattern or feel burned out by dating apps.",
+  "skip_if": "You want quick pickup lines or manipulative texting tricks.",
+  "has_market_views": false,
+  "has_medical_content": true,
+  "fact_card_text": "FO541: Dating solely on spark/attraction repeats old wounds; real love grows through shared emotional presence.",
+  "last_reviewed": "2026-11-29"
+}

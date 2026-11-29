@@ -1,0 +1,94 @@
+{
+  "episode_no": 389,
+  "video_id": "YIszsqhLGIs",
+  "title": "Why the Rich Think Differently: Millionaire Mindset & Wealth Secrets - Kunal Shah |FO389 Raj Shamani",
+  "guest": "Kunal Shah",
+  "published_at": "2025-08-02",
+  "duration_s": 10831,
+  "pillar": "money",
+  "takeaways": [
+    {
+      "text": "Respect compounds slowly through reliable behavior, while trying to be liked chases short-term approval.",
+      "evidence": {
+        "video_id": "YIszsqhLGIs",
+        "episode_no": 389,
+        "start_seconds": 2390,
+        "source_span": "respect is a long-term behavior, like is a short-term behavior",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Kunal Shah",
+        "recorded_on": "2025-08-02",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Mocking people above or around you is subtly accepting lower status—high-agency people study instead of mocking.",
+      "evidence": {
+        "video_id": "YIszsqhLGIs",
+        "episode_no": 389,
+        "start_seconds": 2061,
+        "source_span": "All mockery is accepting lower status.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Kunal Shah",
+        "recorded_on": "2025-08-02",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Society shames public failure, trapping smart young people from experimenting early when stakes are lowest.",
+      "evidence": {
+        "video_id": "YIszsqhLGIs",
+        "episode_no": 389,
+        "start_seconds": 470,
+        "source_span": "one thing which is very shameful today is failure. When you fail in public",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Kunal Shah",
+        "recorded_on": "2025-08-02",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "Notice one habit where you chase short-term approval or mock others—swap it for quiet competence this week.",
+  "best_moments": [
+    {
+      "video_id": "YIszsqhLGIs",
+      "episode_no": 389,
+      "start_seconds": 2390,
+      "source_span": "respect is a long-term behavior, like is a short-term behavior",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Kunal Shah",
+      "recorded_on": "2025-08-02",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "YIszsqhLGIs",
+      "episode_no": 389,
+      "start_seconds": 2061,
+      "source_span": "All mockery is accepting lower status.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Kunal Shah",
+      "recorded_on": "2025-08-02",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "You want sharp, counter-intuitive mental models on wealth, status games, gossip, and fear of failure.",
+  "skip_if": "You want step-by-step personal budgeting templates.",
+  "has_market_views": false,
+  "has_medical_content": false,
+  "fact_card_text": "FO389: Respect is a long-term behavior; being liked is a short-term behavior. Stop trading respect for cheap laughs.",
+  "last_reviewed": "2026-11-29"
+}

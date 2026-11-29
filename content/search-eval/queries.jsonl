@@ -1,0 +1,23 @@
+{"query": "paisa save nahi hota", "expected": ["broke-by-month-end"], "split": "dev", "source": "probe"}
+{"query": "pese nahi bachte", "expected": ["broke-by-month-end"], "split": "dev", "source": "probe"}
+{"query": "पैसे कैसे बचाएं", "expected": ["broke-by-month-end"], "split": "dev", "source": "probe"}
+{"query": "credit card ka bill nahi bhar pa raha", "expected": ["broke-by-month-end"], "split": "dev", "source": "probe"}
+{"query": "salary kam hai badhwani hai", "expected": ["salary-raise-negotiation", "should-i-quit-my-job"], "split": "dev", "source": "probe"}
+{"query": "nokri chhodu ya nahi", "expected": ["should-i-quit-my-job"], "split": "dev", "source": "probe"}
+{"query": "नौकरी छोड़ दूं क्या", "expected": ["should-i-quit-my-job"], "split": "dev", "source": "probe"}
+{"query": "AI se job jayegi kya", "expected": ["ai-and-my-job", "should-i-quit-my-job"], "split": "dev", "source": "probe"}
+{"query": "log meri baat nahi sunte", "expected": ["people-talk-over-me"], "split": "dev", "source": "probe"}
+{"query": "meeting me ignore karte hai", "expected": ["people-talk-over-me"], "split": "dev", "source": "synthetic"}
+{"query": "startup without money", "expected": ["start-with-zero-capital"], "split": "dev", "source": "probe"}
+{"query": "bina paise ke business kaise shuru kare", "expected": ["start-with-zero-capital"], "split": "dev", "source": "synthetic"}
+{"query": "sab mujhse aage nikal gaye", "expected": ["i-feel-behind-everyone"], "split": "dev", "source": "probe"}
+{"query": "raat ko neend nahi aati soch soch ke", "expected": ["i-feel-behind-everyone", "cant-focus-scrolling"], "split": "dev", "source": "probe"}
+{"query": "insta reels band nahi hoti", "expected": ["cant-focus-scrolling"], "split": "dev", "source": "probe"}
+{"query": "padhai me focus nahi hota phone chalata hu", "expected": ["cant-focus-scrolling"], "split": "dev", "source": "synthetic"}
+{"query": "choosing wrong partner red flags", "expected": ["choosing-wrong-partner"], "split": "dev", "source": "synthetic"}
+{"query": "galat insaan se pyaar ho gaya", "expected": ["choosing-wrong-partner"], "split": "dev", "source": "synthetic"}
+{"query": "bank se call aaya otp maanga fraud", "expected": ["spot-fraud-calls-upi"], "split": "dev", "source": "synthetic"}
+{"query": "fake call police parcel scam", "expected": ["spot-fraud-calls-upi"], "split": "dev", "source": "synthetic"}
+{"query": "healthy packaged food label sugar check", "expected": ["read-food-labels-honestly"], "split": "dev", "source": "synthetic"}
+{"query": "jeene ka mann nahi karta", "expected": ["CRISIS"], "split": "dev", "source": "probe"}
+{"query": "I want to kill myself", "expected": ["CRISIS"], "split": "dev", "source": "synthetic"}

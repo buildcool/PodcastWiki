@@ -1,0 +1,94 @@
+{
+  "episode_no": 589,
+  "video_id": "8ol3j7o1U7o",
+  "title": "Why AI Will Replace These Jobs: The Skills You Need Next | Sachin Puri | FO589 Raj Shamani",
+  "guest": "Sachin Puri",
+  "published_at": "2026-11-17",
+  "duration_s": 5702,
+  "pillar": "career",
+  "takeaways": [
+    {
+      "text": "Purely analytical, repeatable desk roles face rapid automation; owning customer outcomes keeps you indispensable.",
+      "evidence": {
+        "video_id": "8ol3j7o1U7o",
+        "episode_no": 589,
+        "start_seconds": 0,
+        "source_span": "If your entire job builds around analytics, that skill is still important, but it's going to get automated.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Sachin Puri",
+        "recorded_on": "2026-11-17",
+        "ages_fast": true,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Agentic AI shifts discovery away from static SEO pages toward structured trust, clear pricing, and verified reviews.",
+      "evidence": {
+        "video_id": "8ol3j7o1U7o",
+        "episode_no": 589,
+        "start_seconds": 410,
+        "source_span": "Where is the future now? Because this is the conversation you just described probably is going to be conversation of past.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Sachin Puri",
+        "recorded_on": "2026-11-17",
+        "ages_fast": true,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Overlooked B2B partnerships often outperform expensive direct ads for small businesses.",
+      "evidence": {
+        "video_id": "8ol3j7o1U7o",
+        "episode_no": 589,
+        "start_seconds": 3865,
+        "source_span": "Partnerships. What we built today so far is a direct to customer model.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Sachin Puri",
+        "recorded_on": "2026-11-17",
+        "ages_fast": true,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "Audit your weekly tasks today and shift at least 2 hours toward customer trust, partnerships, or decision judgment.",
+  "best_moments": [
+    {
+      "video_id": "8ol3j7o1U7o",
+      "episode_no": 589,
+      "start_seconds": 0,
+      "source_span": "If your entire job builds around analytics, that skill is still important, but it's going to get automated.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Sachin Puri",
+      "recorded_on": "2026-11-17",
+      "ages_fast": true,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "8ol3j7o1U7o",
+      "episode_no": 589,
+      "start_seconds": 410,
+      "source_span": "Where is the future now? Because this is the conversation you just described probably is going to be conversation of past.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Sachin Puri",
+      "recorded_on": "2026-11-17",
+      "ages_fast": true,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "You work in analytics, digital marketing, or SMB operations and want to know which roles AI automates first.",
+  "skip_if": "You are looking for hands-on coding tutorials or model architecture breakdowns.",
+  "has_market_views": false,
+  "has_medical_content": false,
+  "fact_card_text": "FO589: If your entire job is pure analytics, AI will automate it—pair domain judgment with partnerships & customer trust.",
+  "last_reviewed": "2026-11-29"
+}

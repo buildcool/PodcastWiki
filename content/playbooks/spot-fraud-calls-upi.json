@@ -1,0 +1,92 @@
+{
+  "slug": "spot-fraud-calls-upi",
+  "pillar": "scams-safety",
+  "subcategory": "Fraud calls & UPI",
+  "their_words_hinglish": "Bank, police ya courier ka scary call aaya — scam 90 second mein kaise pakdein?",
+  "their_words_en": "How do I stop a fraud call, fake police threat, or UPI scam in 90 seconds?",
+  "tags": ["#student", "#20s", "#corporate", "#hinglish", "#english"],
+  "tonight": {
+    "type": "fill_script",
+    "title": "Do this tonight (10 min): Save your 90-second hang-up script & teach parents",
+    "inputs": [
+      {
+        "id": "caller_claim",
+        "label": "Who they claim to be (e.g., CBI, FedEx, bank KYC)",
+        "kind": "text",
+        "placeholder": "CBI / bank KYC team",
+        "default_value": "bank compliance / police"
+      },
+      {
+        "id": "family_contact",
+        "label": "Family member you will verify with first",
+        "kind": "text",
+        "placeholder": "Papa / Didi",
+        "default_value": "family"
+      }
+    ],
+    "output_template": "",
+    "scripts": [
+      {
+        "tone": "polite",
+        "label": "Polite (hang up & verify independently)",
+        "template": "Thank you for calling from {caller_claim}. I never share OTPs, transfer money, or stay on video calls under urgency. I am disconnecting now to verify through the official number on my card/gov portal and speak with {family_contact}."
+      },
+      {
+        "tone": "firm",
+        "label": "Firm (zero negotiation, immediate disconnect)",
+        "template": "Real police and banks do not conduct 'digital arrests' or ask for money/OTPs over phone or video call. I am hanging up and reporting this number to 1930."
+      }
+    ],
+    "questions": [],
+    "bands": []
+  },
+  "if_then": "When any unknown caller creates urgency ('account freeze', 'parcel drugs', 'digital arrest') and asks me not to tell anyone, I will disconnect immediately and wait 5 minutes before calling a trusted family member.",
+  "why_it_happens": [
+    "Scammers combine a friendly or authoritative persona with artificial urgency so your emotional brain (amygdala) hijacks logic in 90 seconds.",
+    "Wait just 2 minutes after hanging up and the panic wave drops sharply—that is why callers forbid you from cutting the call.",
+    "Victims keep paying because scammers stage fake 'bribe an officer to close the case' escalations after hooking fear."
+  ],
+  "sprint": {
+    "day1": "Save National Cyber Crime Helpline 1930 and cybercrime.gov.in in your phone AND your parents' phones.",
+    "day3": "Set one family rule: zero money transfers or OTPs on any live phone/video call—always hang up and call back on an official number.",
+    "day7": "Brief parents/elders in 3 minutes on 'digital arrest' scams (no real Indian court or police arrests on Skype/WhatsApp)."
+  },
+  "dont_use_if": [
+    {
+      "condition": "Money has already been debited or you feel threatened in person",
+      "instead": "Do not argue with the caller—call 1930 (Cyber Crime) and your bank fraud desk immediately, or dial 112 for physical danger.",
+      "is_unsafe": true
+    }
+  ],
+  "proof": [
+    {
+      "video_id": "5pZuXAUke9w",
+      "episode_no": 543,
+      "start_seconds": 886,
+      "source_span": "If you don't act if you don't believe if you stop for 2 minutes the effect begins to wave right but in first 90 seconds",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Sunil Bajpai",
+      "recorded_on": "2026-08-01",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "5pZuXAUke9w",
+      "episode_no": 543,
+      "start_seconds": 6,
+      "source_span": "there is somebody with authority who tells you that there is a problem and the best part is the scammer is a friendly person.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Sunil Bajpai",
+      "recorded_on": "2026-08-01",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "disagreements": [],
+  "fact_card_text": "FO543: Fraud calls hijack your panic brain in 90 seconds. Hang up, wait 2 minutes, and the fear wave breaks. Save 1930.",
+  "last_reviewed": "2026-11-29"
+}

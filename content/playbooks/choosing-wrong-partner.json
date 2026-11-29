@@ -1,0 +1,112 @@
+{
+  "slug": "choosing-wrong-partner",
+  "pillar": "relationships",
+  "subcategory": "Crush, breakup & dating",
+  "their_words_hinglish": "Baar baar galat insaan se pyaar ya toxic partner kyun milta hai?",
+  "their_words_en": "Why do I keep choosing the wrong partner or feeling lonely?",
+  "tags": ["#20s", "#hinglish", "#english"],
+  "tonight": {
+    "type": "fill_script",
+    "title": "Do this tonight (10 min): Set an honest boundary or clarity check",
+    "inputs": [
+      {
+        "id": "name",
+        "label": "Their name",
+        "kind": "text",
+        "placeholder": "Kabir / Meera",
+        "default_value": "hey"
+      },
+      {
+        "id": "pattern",
+        "label": "The pattern or expectation that hurts you",
+        "kind": "text",
+        "placeholder": "disappearing for days whenever we disagree",
+        "default_value": "going silent whenever we need to talk honestly about where this is going"
+      },
+      {
+        "id": "need",
+        "label": "What you need going forward",
+        "kind": "text",
+        "placeholder": "clear, respectful communication—or space to step back",
+        "default_value": "consistent honesty and effort rather than mixed signals"
+      }
+    ],
+    "output_template": "",
+    "scripts": [
+      {
+        "tone": "polite",
+        "label": "Polite (clear boundary, low drama)",
+        "template": "Hey {name}, I care about being honest with you. Lately {pattern} leaves me drained. Going forward I need {need}. Can we talk calmly about whether we both want the same thing?"
+      },
+      {
+        "tone": "firm",
+        "label": "Firm (protecting your peace)",
+        "template": "{name}, I'm stepping back from dynamics that involve {pattern}. I'm looking for {need}, and if that doesn't work for you, it's healthier for us both to stop here."
+      }
+    ],
+    "questions": [],
+    "bands": []
+  },
+  "if_then": "When I feel an instant intense 'butterfly' spark with someone new, I will slow down and observe how they handle tough feedback and conflict over 60 days before committing.",
+  "why_it_happens": [
+    "Attraction often chases familiar childhood patterns ('repetition compulsion') rather than long-term compatibility.",
+    "Instant high-intensity 'vibes' can mask red flags; shared real-world challenges and tough-love honesty test real character.",
+    "Sociology shows roughly half the people we call friends don't see us the same way—invest deeply in true companions who tell you the truth."
+  ],
+  "sprint": {
+    "day1": "Write down the 3 non-negotiable values you need in a partner/friend—separate from looks or instant chemistry.",
+    "day3": "If a current tie crosses a clear boundary, send the polite or firm message above (only if safe).",
+    "day7": "Spend 1 hour offline with one genuine friend—real connection builds through shared presence, not texting."
+  },
+  "dont_use_if": [
+    {
+      "condition": "You face threats, stalking, physical violence, or coercive control from a partner or family member",
+      "instead": "Do NOT send a confrontation text that could escalate danger. Reach out silently to Women's Helpline 181, Emergency 112, or Tele-MANAS 14416.",
+      "is_unsafe": true
+    }
+  ],
+  "proof": [
+    {
+      "video_id": "t8sS6Lk3cYo",
+      "episode_no": 541,
+      "start_seconds": 1590,
+      "source_span": "one of the stupidest things right now is that people date people they're attracted to.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Dr. K (Alok Kanojia)",
+      "recorded_on": "2026-07-28",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "khp7AnOJn8g",
+      "episode_no": 576,
+      "start_seconds": 0,
+      "source_span": "Half of the people you think of as friends, do not see you as a friend back.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "research",
+      "speaker": "Adam Grant",
+      "recorded_on": "2026-10-17",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "khp7AnOJn8g",
+      "episode_no": 576,
+      "start_seconds": 4280,
+      "source_span": "the signal that somebody is a great companion is tough love.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "research",
+      "speaker": "Adam Grant",
+      "recorded_on": "2026-10-17",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "disagreements": [],
+  "fact_card_text": "Attraction follows old patterns, not healthy futures. Watch how someone handles conflict and tough honesty—not the first-date vibe.",
+  "last_reviewed": "2026-11-29"
+}

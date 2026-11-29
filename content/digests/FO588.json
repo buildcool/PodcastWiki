@@ -1,0 +1,94 @@
+{
+  "episode_no": 588,
+  "video_id": "BgeNDG5jD60",
+  "title": "Why People Ignore You: The Communication Mistakes You Need To Fix | Vinh Giang | FO588 Raj Shamani",
+  "guest": "Vinh Giang",
+  "published_at": "2026-11-14",
+  "duration_s": 8542,
+  "pillar": "work-people",
+  "takeaways": [
+    {
+      "text": "Your posture and physical presence introduce you in every room before you speak a single word.",
+      "evidence": {
+        "video_id": "BgeNDG5jD60",
+        "episode_no": 588,
+        "start_seconds": 3311,
+        "source_span": "when it comes to posture your posture introduces you before you introduce yourself",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Vinh Giang",
+        "recorded_on": "2026-11-14",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Real listening ('last word, last letter' attention) improves relationships faster than clever talking.",
+      "evidence": {
+        "video_id": "BgeNDG5jD60",
+        "episode_no": 588,
+        "start_seconds": 0,
+        "source_span": "Our relationships got significantly better when I learned to listen more.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Vinh Giang",
+        "recorded_on": "2026-11-14",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Everyday work struggles turn into memorable stories when you mine specific moments instead of generic slogans.",
+      "evidence": {
+        "video_id": "BgeNDG5jD60",
+        "episode_no": 588,
+        "start_seconds": 4200,
+        "source_span": "What happens as a result when we tell more stories? We feel more connected to each other.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Vinh Giang",
+        "recorded_on": "2026-11-14",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "Record a 60-second video introducing your work today—watch it muted first to fix shrunk posture.",
+  "best_moments": [
+    {
+      "video_id": "BgeNDG5jD60",
+      "episode_no": 588,
+      "start_seconds": 3311,
+      "source_span": "when it comes to posture your posture introduces you before you introduce yourself",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Vinh Giang",
+      "recorded_on": "2026-11-14",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "BgeNDG5jD60",
+      "episode_no": 588,
+      "start_seconds": 0,
+      "source_span": "Our relationships got significantly better when I learned to listen more.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Vinh Giang",
+      "recorded_on": "2026-11-14",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "People interrupt you in meetings or you feel shy speaking English as a second language.",
+  "skip_if": "You already speak professionally on stage and want advanced keynote rhetoric.",
+  "has_market_views": false,
+  "has_medical_content": false,
+  "fact_card_text": "FO588: Your posture introduces you before your words do. Speak with full breath and stop playing small.",
+  "last_reviewed": "2026-11-29"
+}

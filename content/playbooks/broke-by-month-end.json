@@ -1,0 +1,98 @@
+{
+  "slug": "broke-by-month-end",
+  "pillar": "money",
+  "subcategory": "Broke by month-end",
+  "their_words_hinglish": "Salary aati hai, 20 tarikh tak khatam ho jaati hai — kuch bachta hi nahi",
+  "their_words_en": "I earn okay, why am I still broke by month-end?",
+  "tags": ["#20s", "#corporate", "#student", "#hinglish", "#english"],
+  "tonight": {
+    "type": "money_split",
+    "title": "Do this tonight (10 min): Find your month-end leak & salary-day split",
+    "inputs": [
+      {
+        "id": "take_home",
+        "label": "Monthly in-hand salary / income (₹)",
+        "kind": "rupees",
+        "placeholder": "45000",
+        "default_value": 45000
+      },
+      {
+        "id": "fixed_costs",
+        "label": "Rent, groceries, bills & essentials (₹)",
+        "kind": "rupees",
+        "placeholder": "20000",
+        "default_value": 20000
+      },
+      {
+        "id": "emis",
+        "label": "EMIs, credit card dues & loans (₹)",
+        "kind": "rupees",
+        "placeholder": "8000",
+        "default_value": 8000
+      },
+      {
+        "id": "variable_spend",
+        "label": "Eating out, UPI impulses, weekends (₹)",
+        "kind": "rupees",
+        "placeholder": "15000",
+        "default_value": 15000
+      }
+    ],
+    "output_template": "Auto-transfer ₹{save} on salary day before spending. Weekly guilt-free UPI cap: ₹{weekly_cap}.",
+    "scripts": [],
+    "questions": [],
+    "bands": []
+  },
+  "if_then": "When my salary lands on the 1st, I will auto-transfer ₹{save} into a separate account before opening any shopping or food app.",
+  "why_it_happens": [
+    "More income doesn't fix unmeasured spending—your lifestyle quietly expands to match every raise (the money trap).",
+    "Saving 'whatever is left on the 28th' fails because UPI friction is zero while willpower is finite.",
+    "High-interest debt and status purchases drain future choices before emergency cash exists."
+  ],
+  "sprint": {
+    "day1": "Run the split above, open a separate savings/liquid account, and set a standing transfer for salary day +1.",
+    "day3": "Pull last 30 days of UPI + card statements and highlight your top 3 impulse categories—cut one recurring leak.",
+    "day7": "Check your weekly cap balance; if EMIs exceed 30% of take-home, stop all new credit card EMIs until cleared."
+  },
+  "dont_use_if": [
+    {
+      "condition": "You have unpaid credit card minimum-dues (> 36% APR) or predatory loan-app debt",
+      "instead": "Pay off high-interest debt aggressively before investing in equity or SIPs—only keep a tiny ₹15k–₹25k cash buffer."
+    },
+    {
+      "condition": "Your fixed essentials alone exceed 85% of take-home income",
+      "instead": "Cutting ₹50 coffees won't fix a structural income gap; focus on the Salary Raise or Side-Income playbooks first."
+    }
+  ],
+  "proof": [
+    {
+      "video_id": "5UTkieEX-bA",
+      "episode_no": 540,
+      "start_seconds": 3502,
+      "source_span": "even if you have a number in mind, I guarantee you when you get there, the number will change",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "personal_story",
+      "speaker": "Alok Sama",
+      "recorded_on": "2026-07-25",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "YIszsqhLGIs",
+      "episode_no": 389,
+      "start_seconds": 2730,
+      "source_span": "friends family nobody really wants to hang around with poor people especially if you have become poor through your own choices",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Kunal Shah",
+      "recorded_on": "2025-08-02",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "disagreements": [],
+  "fact_card_text": "Even if you pick a target number, it shifts when you get there. Automate your split on salary day.",
+  "last_reviewed": "2026-11-29"
+}

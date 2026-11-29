@@ -1,0 +1,88 @@
+{
+  "slug": "ai-and-my-job",
+  "pillar": "career",
+  "subcategory": "AI and my job",
+  "their_words_hinglish": "AI se meri naukri chali jayegi kya? Ab aage kya seekhun?",
+  "their_words_en": "Will AI replace my job, and what should I learn next?",
+  "tags": ["#student", "#20s", "#corporate", "#english", "#hinglish"],
+  "tonight": {
+    "type": "scorecard",
+    "title": "Do this tonight (10 min): Check how exposed your current role is",
+    "inputs": [],
+    "output_template": "",
+    "scripts": [],
+    "questions": [
+      "Is more than 60% of your week spent summarizing, formatting, or moving standard data/reports?",
+      "Could someone verify your output cleanly from a rubric without domain judgment?",
+      "Have you avoided using AI voice/screen tools inside your daily workflow this month?",
+      "Do you rarely talk directly to customers, users, or cross-functional decision makers?",
+      "Are you chasing shiny AI tool lists every 6 months instead of solving one real business problem?"
+    ],
+    "bands": [
+      "0-1 Yes: LOW EXPOSURE — Keep deepening domain judgment and start automating your slowest weekly task.",
+      "2-3 Yes: SHIFTING FAST — Pair your subject expertise with AI workflows now so you become the person managing the tools.",
+      "4-5 Yes: HIGH AUTOMATION RISK — Stop doing purely repetitive work; move closer to customer judgment, product, or distribution."
+    ]
+  },
+  "if_then": "When I open a repetitive report or research task this week, I will spend 15 minutes building a reusable AI workflow for it instead of doing it manually.",
+  "why_it_happens": [
+    "AI automates isolated tasks—especially pure analytics and routine reporting—far faster than whole accountable roles.",
+    "Chasing every new AI tool creates 'skill paranoia' every 6 months; deep domain expertise plus AI execution wins.",
+    "Teams using AI as an executive assistant multiply small-team output without needing 200-person headcount."
+  ],
+  "sprint": {
+    "day1": "List the 5 tasks you spend the most hours on every week and pick the most repetitive one.",
+    "day3": "Test an AI voice or screen-sharing workflow on that single task until it saves at least 30 minutes.",
+    "day7": "Share one working AI workflow with your manager or client to position yourself as a multiplier, not a cost."
+  },
+  "dont_use_if": [
+    {
+      "condition": "You work with confidential medical, legal, client PII, or proprietary company code",
+      "instead": "Never paste sensitive client or company data into unapproved public AI tools—check employer policy first."
+    }
+  ],
+  "proof": [
+    {
+      "video_id": "8ol3j7o1U7o",
+      "episode_no": 589,
+      "start_seconds": 0,
+      "source_span": "If your entire job builds around analytics, that skill is still important, but it's going to get automated.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Sachin Puri",
+      "recorded_on": "2026-11-17",
+      "ages_fast": true,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "XwawXRaNfzM",
+      "episode_no": 558,
+      "start_seconds": 2551,
+      "source_span": "they attacked the problem is subject matter expertise. Raj, I can't be building AI models and agentic systems",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Sauvik Banerjjee",
+      "recorded_on": "2026-09-05",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "0-FUhQKe-eU",
+      "episode_no": 376,
+      "start_seconds": 970,
+      "source_span": "This causes a lot of skill paranoia.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Vaibhav Sisinty",
+      "recorded_on": "2025-07-03",
+      "ages_fast": true,
+      "verification": "span_matched"
+    }
+  ],
+  "disagreements": [],
+  "fact_card_text": "AI automates repetitive tasks, not domain judgment. Stop chasing every tool—automate your slowest weekly job.",
+  "last_reviewed": "2026-11-29"
+}

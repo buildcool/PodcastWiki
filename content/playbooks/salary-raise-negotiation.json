@@ -1,0 +1,102 @@
+{
+  "slug": "salary-raise-negotiation",
+  "pillar": "money",
+  "subcategory": "Salary & raises",
+  "their_words_hinglish": "Kaam zyada hai, salary kam hai — boss se increment kaise maangun?",
+  "their_words_en": "I'm underpaid at work — how do I ask for a raise?",
+  "tags": ["#corporate", "#20s", "#english", "#hinglish"],
+  "tonight": {
+    "type": "fill_script",
+    "title": "Do this tonight (10 min): Build your raise-ask message",
+    "inputs": [
+      {
+        "id": "manager_name",
+        "label": "Manager's first name",
+        "kind": "text",
+        "placeholder": "Ananya",
+        "default_value": "Ananya"
+      },
+      {
+        "id": "win_metric",
+        "label": "One measurable outcome you drove",
+        "kind": "text",
+        "placeholder": "cut onboarding drop-off by 18% and owned the Q3 launch",
+        "default_value": "delivered the Q3 release ahead of schedule and reduced support tickets by 20%"
+      },
+      {
+        "id": "target_ctc",
+        "label": "Target compensation / hike",
+        "kind": "text",
+        "placeholder": "₹14 LPA (or 25% revision)",
+        "default_value": "a 22% compensation revision"
+      }
+    ],
+    "output_template": "",
+    "scripts": [
+      {
+        "tone": "polite",
+        "label": "Polite (collaborative review)",
+        "template": "Hi {manager_name}, over the past few months I {win_metric}. Before the review cycle locks, I'd love 15 minutes to align on what it takes to move toward {target_ctc} and take on higher ownership next quarter."
+      },
+      {
+        "tone": "firm",
+        "label": "Firm (clear market benchmark)",
+        "template": "Hi {manager_name}, I value building here and have consistently taken cross-team ownership—specifically, I {win_metric}. Based on market benchmarks for this scope, I'm requesting {target_ctc}. If budget isn't open this quarter, let's agree on exact milestones and a date."
+      }
+    ],
+    "questions": [],
+    "bands": []
+  },
+  "if_then": "When my manager sends a generic 'wait until next appraisal' reply, I will ask for two written milestones and a review date within 90 days.",
+  "why_it_happens": [
+    "Employees are told hard work alone earns promotions—in reality, cross-functional ownership and visible outcomes drive raises.",
+    "Purely technical contributors often stay invisible because they solve tickets quietly instead of owning business metrics.",
+    "Without a specific number and benchmark, managers default to the standard 8–10% band."
+  ],
+  "sprint": {
+    "day1": "Write down 3 measurable wins from the last 6 months and benchmark your role across 3 job postings or peers.",
+    "day3": "Send the polite or firm message above to book a 15-minute 1:1—never ambush your manager in a hallway.",
+    "day7": "Follow up in writing summarizing the agreed targets, timeline, or decision so nothing gets forgotten."
+  },
+  "dont_use_if": [
+    {
+      "condition": "You are still in your first 90 days or on an active Performance Improvement Plan",
+      "instead": "Spend 60 days shipping one undeniable cross-team deliverable first before raising pay."
+    },
+    {
+      "condition": "Your company just announced layoffs or a frozen payroll cycle",
+      "instead": "Negotiate scope, title, or retention bonus timeline—or quietly interview outside for market leverage."
+    }
+  ],
+  "proof": [
+    {
+      "video_id": "XwawXRaNfzM",
+      "episode_no": 558,
+      "start_seconds": 2706,
+      "source_span": "A lot of lies are told, Raj. Not one.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Sauvik Banerjjee",
+      "recorded_on": "2026-09-05",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "XwawXRaNfzM",
+      "episode_no": 558,
+      "start_seconds": 2963,
+      "source_span": "A guy part of a team suddenly takes ownership and drives a deliverable",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Sauvik Banerjjee",
+      "recorded_on": "2026-09-05",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "disagreements": [],
+  "fact_card_text": "Promotions rarely reward silent effort alone—document measurable wins and cross-team ownership before asking.",
+  "last_reviewed": "2026-11-29"
+}

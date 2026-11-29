@@ -1,0 +1,164 @@
+{
+  "pillars": [
+    {
+      "slug": "money",
+      "title": "Money",
+      "hinglish_label": "Paisa",
+      "description": "Cash flow, debt & EMIs, first investments, salary growth, and money mindset.",
+      "subcategories": [
+        "Broke by month-end",
+        "Debt, EMIs & credit cards",
+        "First ₹10k invested",
+        "Salary & raises"
+      ],
+      "browse_only": false
+    },
+    {
+      "slug": "career",
+      "title": "Career & Studies",
+      "hinglish_label": "Career aur Padhai",
+      "description": "Choosing courses or jobs, career switches, growth plateaus, and AI-proofing skills.",
+      "subcategories": [
+        "Which course or college",
+        "Exams (UPSC/JEE/NEET)",
+        "First job",
+        "Stuck or switching",
+        "AI and my job"
+      ],
+      "browse_only": false
+    },
+    {
+      "slug": "work-people",
+      "title": "Work & People",
+      "hinglish_label": "Office aur Log",
+      "description": "Commanding respect in rooms, handling managers, negotiation, and genuine networking.",
+      "subcategories": [
+        "Ignored or talked over",
+        "Manager problems",
+        "Negotiating",
+        "Networking"
+      ],
+      "browse_only": false
+    },
+    {
+      "slug": "own-work",
+      "title": "Own Income",
+      "hinglish_label": "Apna Kaam",
+      "description": "Starting with zero capital, winning your first 10 customers, pricing, and boring businesses.",
+      "subcategories": [
+        "Start with zero capital",
+        "First 10 customers",
+        "Pricing"
+      ],
+      "browse_only": false
+    },
+    {
+      "slug": "mind",
+      "title": "Mind",
+      "hinglish_label": "Dimaag",
+      "description": "Overthinking, anxiety, phone addiction, rejection, and feeling behind peers.",
+      "subcategories": [
+        "Overthinking & anxiety",
+        "Focus & scrolling",
+        "Rejection & failure",
+        "Feeling behind"
+      ],
+      "browse_only": false
+    },
+    {
+      "slug": "relationships",
+      "title": "Relationships & Family",
+      "hinglish_label": "Rishte",
+      "description": "Family pressure, breakups, loneliness, choosing the right partner, and boundaries.",
+      "subcategories": [
+        "Family pressure",
+        "Crush, breakup & dating",
+        "Loneliness",
+        "Toxic people"
+      ],
+      "browse_only": false
+    },
+    {
+      "slug": "health",
+      "title": "Health & Energy",
+      "hinglish_label": "Sehat",
+      "description": "Sleep, daily energy, reading food labels honestly, and avoiding medical myths.",
+      "subcategories": [
+        "Sleep",
+        "Energy & food labels",
+        "Weight",
+        "Sexual health"
+      ],
+      "browse_only": false
+    },
+    {
+      "slug": "scams-safety",
+      "title": "Scams & Safety",
+      "hinglish_label": "Dhokha",
+      "description": "Spotting fraud calls, UPI traps, fake jobs, predatory loan apps, and misleading labels.",
+      "subcategories": [
+        "Fraud calls & UPI",
+        "Fake jobs & loan apps",
+        "Investment scams & finfluencers",
+        "Label tricks"
+      ],
+      "browse_only": false
+    },
+    {
+      "slug": "world",
+      "title": "Understand the World",
+      "hinglish_label": "Duniya Samjho",
+      "description": "Geopolitics, future of AI, and true stories from crime, military, and space.",
+      "subcategories": [
+        "Geopolitics",
+        "Future of AI",
+        "True stories (crime, military, space)"
+      ],
+      "browse_only": true
+    }
+  ],
+  "home_cards": [
+    {
+      "playbook_slug": "broke-by-month-end",
+      "title_hinglish": "Salary aati hai, 20 tarikh tak khatam",
+      "title_en": "I earn okay, still broke by month-end",
+      "pillar": "money",
+      "time_label": "3 min"
+    },
+    {
+      "playbook_slug": "people-talk-over-me",
+      "title_hinglish": "Meeting mein log meri baat nahi sunte",
+      "title_en": "People talk over me or ignore me",
+      "pillar": "work-people",
+      "time_label": "3 min"
+    },
+    {
+      "playbook_slug": "should-i-quit-my-job",
+      "title_hinglish": "Naukri chhodun ya nahi?",
+      "title_en": "Should I quit my job or stay?",
+      "pillar": "career",
+      "time_label": "3 min"
+    },
+    {
+      "playbook_slug": "i-feel-behind-everyone",
+      "title_hinglish": "Sab mujhse aage nikal gaye",
+      "title_en": "I feel behind everyone my age",
+      "pillar": "mind",
+      "time_label": "3 min"
+    },
+    {
+      "playbook_slug": "start-with-zero-capital",
+      "title_hinglish": "Bina paise ke apna kaam shuru karna hai",
+      "title_en": "Start earning on my own with zero capital",
+      "pillar": "own-work",
+      "time_label": "3 min"
+    },
+    {
+      "playbook_slug": "cant-focus-scrolling",
+      "title_hinglish": "Phone aur reels band nahi hote, focus zero hai",
+      "title_en": "Can't focus, always stuck scrolling",
+      "pillar": "mind",
+      "time_label": "3 min"
+    }
+  ]
+}

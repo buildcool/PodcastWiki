@@ -1,0 +1,88 @@
+{
+  "slug": "cant-focus-scrolling",
+  "pillar": "mind",
+  "subcategory": "Focus & scrolling",
+  "their_words_hinglish": "Insta reels aur phone band nahi hote — padhai ya kaam pe focus zero hai",
+  "their_words_en": "I can't focus and keep getting pulled into reels and my phone",
+  "tags": ["#student", "#20s", "#corporate", "#hinglish", "#english"],
+  "tonight": {
+    "type": "scorecard",
+    "title": "Do this tonight (10 min): Audit your attention leaks",
+    "inputs": [],
+    "output_template": "",
+    "scripts": [],
+    "questions": [
+      "Does your phone sit visible on your desk while you try to study or work?",
+      "Is checking your phone the very first thing you do within 5 minutes of waking up?",
+      "Do you switch between tabs, WhatsApp, and Reels more than every 10 minutes during work?",
+      "Do you skip real breaks and instead 'rest' by scrolling short videos?",
+      "Do you rely on vague goals ('I will study more') instead of exact time-and-place triggers?"
+    ],
+    "bands": [
+      "0-1 Yes: CLEAN BASELINE — Protect your morning hour and keep phone out of sight during deep blocks.",
+      "2-3 Yes: ATTENTION TAXED — Put your phone in another room for one 45-minute block and switch breaks to screen-free recovery.",
+      "4-5 Yes: DOPAMINE HIJACK — Your phone is actively lowering working intelligence in sessions. Remove social apps from home screen tonight."
+    ]
+  },
+  "if_then": "When I sit down to study or do deep work, I will place my phone in another room or drawer before opening my laptop.",
+  "why_it_happens": [
+    "Even having your phone visible on the desk measurably lowers fluid intelligence and problem-solving capacity.",
+    "Every context switch between tasks and notifications costs time and mental energy—multitasking is an illusion.",
+    "Vague intentions fail; 'implementation intentions' (exact if-then rules) wire new neural patterns reliably."
+  ],
+  "sprint": {
+    "day1": "Put your phone in another room during one 45-minute focus sprint and charge it outside arms-reach tonight.",
+    "day3": "Replace one scrolling break with a real screen-free walk or eyes-closed rest (even 10 minutes restores attention).",
+    "day7": "Check your daily screen-time report and move your #1 time-sink app off the home screen."
+  },
+  "dont_use_if": [
+    {
+      "condition": "Severe sleep deprivation, chronic fatigue, or suspected ADHD/depression",
+      "instead": "No productivity hack beats medical evaluation or sleep recovery—speak with a qualified doctor or mental health professional."
+    }
+  ],
+  "proof": [
+    {
+      "video_id": "4Vz6L8B73i4",
+      "episode_no": 559,
+      "start_seconds": 0,
+      "source_span": "If you let people have their phones out, the IQ of your employees is lower.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "research",
+      "speaker": "Dr Sahar Yousef",
+      "recorded_on": "2026-09-08",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "4Vz6L8B73i4",
+      "episode_no": 559,
+      "start_seconds": 3834,
+      "source_span": "Every single time you switch your attention, you pay for it. It's not free.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "research",
+      "speaker": "Dr Sahar Yousef",
+      "recorded_on": "2026-09-08",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "4Vz6L8B73i4",
+      "episode_no": 559,
+      "start_seconds": 1621,
+      "source_span": "then we start going into something that we call implementation intentions. And this is from research from Peter",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "research",
+      "speaker": "Dr Sahar Yousef",
+      "recorded_on": "2026-09-08",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "disagreements": [],
+  "fact_card_text": "Even a visible phone on your desk lowers fluid intelligence. Put it in another room for one 45-minute block today.",
+  "last_reviewed": "2026-11-29"
+}

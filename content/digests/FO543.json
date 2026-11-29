@@ -1,0 +1,94 @@
+{
+  "episode_no": 543,
+  "video_id": "5pZuXAUke9w",
+  "title": "Why Fraud Calls Work: The Psychology of Trust & Authority | Sunil Bajpai | FO543 Raj Shamani",
+  "guest": "Sunil Bajpai",
+  "published_at": "2026-08-01",
+  "duration_s": 5379,
+  "pillar": "scams-safety",
+  "takeaways": [
+    {
+      "text": "Every major phone scam combines a friendly/helpful hook with fake authority to trigger compliance.",
+      "evidence": {
+        "video_id": "5pZuXAUke9w",
+        "episode_no": 543,
+        "start_seconds": 6,
+        "source_span": "there is somebody with authority who tells you that there is a problem and the best part is the scammer is a friendly person.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Sunil Bajpai",
+        "recorded_on": "2026-08-01",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Your emotional machinery gets hijacked in 90 seconds—if you simply hang up and wait 2 minutes, logic returns.",
+      "evidence": {
+        "video_id": "5pZuXAUke9w",
+        "episode_no": 543,
+        "start_seconds": 886,
+        "source_span": "If you don't act if you don't believe if you stop for 2 minutes the effect begins to wave",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Sunil Bajpai",
+        "recorded_on": "2026-08-01",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Same psychological playbook scaled from ₹10k frauds up to ₹58 crore 'digital arrest' cases.",
+      "evidence": {
+        "video_id": "5pZuXAUke9w",
+        "episode_no": 543,
+        "start_seconds": 1644,
+        "source_span": "58 crores out of somebody so this is the largest one that happened right 72 years yeah same playbook",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Sunil Bajpai",
+        "recorded_on": "2026-08-01",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "Save 1930 in your parents' phones today and set a strict rule: zero money or OTPs on any live call.",
+  "best_moments": [
+    {
+      "video_id": "5pZuXAUke9w",
+      "episode_no": 543,
+      "start_seconds": 6,
+      "source_span": "there is somebody with authority who tells you that there is a problem and the best part is the scammer is a friendly person.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Sunil Bajpai",
+      "recorded_on": "2026-08-01",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "5pZuXAUke9w",
+      "episode_no": 543,
+      "start_seconds": 886,
+      "source_span": "If you don't act if you don't believe if you stop for 2 minutes the effect begins to wave",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Sunil Bajpai",
+      "recorded_on": "2026-08-01",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "You or your parents use UPI, WhatsApp, or answer unknown delivery/bank/police calls.",
+  "skip_if": "You want technical cybersecurity penetration-testing tutorials.",
+  "has_market_views": false,
+  "has_medical_content": false,
+  "fact_card_text": "FO543: Scammers hijack your panic center in 90 seconds. Hang up, wait 2 minutes, and the illusion breaks.",
+  "last_reviewed": "2026-11-29"
+}
