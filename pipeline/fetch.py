@@ -8,6 +8,8 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
+import urllib.error
 import urllib.request
 from datetime import date, datetime, timezone
 from pathlib import Path
@@ -79,15 +81,28 @@ def parse_json3_segments(payload: dict[str, Any]) -> list[RawCaptionSegment]:
 
 
 def _pick_caption_track(info: dict[str, Any]) -> tuple[str, str, str] | None:
-    """Return (lang_code, source_kind, url) preferring manual/auto en, en-IN, hi."""
+    """Return (lang_code, source_kind, url), preferring manual or non-translated native auto-captions."""
     preferred_langs = ["en", "en-IN", "en-US", "en-GB", "hi"]
-    for source_kind, bucket_key in (("manual", "subtitles"), ("auto", "automatic_captions")):
-        tracks = info.get(bucket_key) or {}
-        for lang in preferred_langs:
-            entries = tracks.get(lang) or []
-            for entry in entries:
-                if entry.get("ext") == "json3" and entry.get("url"):
-                    return lang, source_kind, entry["url"]
+    # 1. Manual subtitles first
+    manual = info.get("subtitles") or {}
+    for lang in preferred_langs:
+        for entry in manual.get(lang) or []:
+            if entry.get("ext") == "json3" and entry.get("url"):
+                return lang, "manual", entry["url"]
+
+    # 2. Native automatic captions (exclude machine-translated tlang= endpoints which 429 heavily)
+    auto = info.get("automatic_captions") or {}
+    for lang in preferred_langs:
+        for entry in auto.get(lang) or []:
+            url = entry.get("url") or ""
+            if entry.get("ext") == "json3" and url and "tlang=" not in url:
+                return lang, "auto", url
+
+    # 3. Fallback to any available preferred auto track
+    for lang in preferred_langs:
+        for entry in auto.get(lang) or []:
+            if entry.get("ext") == "json3" and entry.get("url"):
+                return lang, "auto", entry["url"]
     return None
 
 
@@ -145,35 +160,47 @@ def fetch_video(video_id: str, force: bool = False) -> Path:
     if picked:
         lang_code, source_kind, cap_url = picked
         caption_source = f"{source_kind}:{lang_code}:json3"
-        try:
-            req = urllib.request.Request(
-                cap_url,
-                headers={"User-Agent": "Mozilla/5.0 (compatible; PodcastWiki/1.0)"},
-            )
-            with urllib.request.urlopen(req, timeout=30) as resp:
-                cap_payload = json.loads(resp.read().decode("utf-8"))
-            segments = parse_json3_segments(cap_payload)
-            picked_lang = _normalize_lang(lang_code, segments)
-        except Exception:
-            # Fallback: let yt-dlp write subtitle file into temp dir if direct URL blocked
-            with tempfile.TemporaryDirectory() as tmpdir:
-                sub_opts = {
-                    "quiet": True,
-                    "no_warnings": True,
-                    "skip_download": True,
-                    "writesubtitles": source_kind == "manual",
-                    "writeautomaticsub": source_kind == "auto",
-                    "subtitleslangs": [lang_code],
-                    "subtitlesformat": "json3",
-                    "outtmpl": str(Path(tmpdir) / "%(id)s.%(ext)s"),
-                }
-                with YoutubeDL(sub_opts) as sub_ydl:
-                    sub_ydl.download([url])
-                json3_files = list(Path(tmpdir).glob("*.json3"))
-                if json3_files:
-                    cap_payload = json.loads(json3_files[0].read_text(encoding="utf-8"))
-                    segments = parse_json3_segments(cap_payload)
-                    picked_lang = _normalize_lang(lang_code, segments)
+        for attempt in range(3):
+            try:
+                req = urllib.request.Request(
+                    cap_url,
+                    headers={"User-Agent": "Mozilla/5.0 (compatible; PodcastWiki/1.0)"},
+                )
+                with urllib.request.urlopen(req, timeout=30) as resp:
+                    cap_payload = json.loads(resp.read().decode("utf-8"))
+                segments = parse_json3_segments(cap_payload)
+                picked_lang = _normalize_lang(lang_code, segments)
+                break
+            except urllib.error.HTTPError as err:
+                if err.code == 429 and attempt < 2:
+                    time.sleep(8 * (attempt + 1))
+                    continue
+                break
+            except Exception:
+                break
+
+        if not segments:
+            try:
+                with tempfile.TemporaryDirectory() as tmpdir:
+                    sub_opts = {
+                        "quiet": True,
+                        "no_warnings": True,
+                        "skip_download": True,
+                        "writesubtitles": source_kind == "manual",
+                        "writeautomaticsub": source_kind == "auto",
+                        "subtitleslangs": [lang_code],
+                        "subtitlesformat": "json3",
+                        "outtmpl": str(Path(tmpdir) / "%(id)s.%(ext)s"),
+                    }
+                    with YoutubeDL(sub_opts) as sub_ydl:
+                        sub_ydl.download([url])
+                    json3_files = list(Path(tmpdir).glob("*.json3"))
+                    if json3_files:
+                        cap_payload = json.loads(json3_files[0].read_text(encoding="utf-8"))
+                        segments = parse_json3_segments(cap_payload)
+                        picked_lang = _normalize_lang(lang_code, segments)
+            except Exception as exc:
+                print(f"Warning: captions unavailable for {video_id} ({exc})", file=sys.stderr)
 
     raw_ep = RawEpisode(
         video_id=video_id,
@@ -218,6 +245,7 @@ def main() -> int:
     parser.add_argument("targets", nargs="*", help="Video IDs or FO<no> episode codes (e.g. FO590)")
     parser.add_argument("--seed", action="store_true", help="Fetch the 16 seed episodes from PLAN.md §8")
     parser.add_argument("--force", action="store_true", help="Re-fetch even if raw JSON already exists")
+    parser.add_argument("--delay", type=float, default=6.0, help="Seconds to wait between video fetches")
     parser.add_argument("--upgrade-yt-dlp", action="store_true", help="Upgrade yt-dlp before fetching")
     args = parser.parse_args()
 
@@ -247,12 +275,16 @@ def main() -> int:
     if not video_ids:
         parser.error("Provide video IDs, FO codes, or --seed")
 
-    for vid in dict.fromkeys(video_ids):
+    unique_ids = list(dict.fromkeys(video_ids))
+    for idx, vid in enumerate(unique_ids):
+        raw_exists = (RAW_DIR / f"{vid}.json").exists()
         try:
             path = fetch_video(vid, force=args.force)
             print(f"Fetched {vid} -> {path.relative_to(RAW_DIR.parent.parent)}")
         except Exception as exc:
             print(f"Error fetching {vid}: {exc}", file=sys.stderr)
+        if idx < len(unique_ids) - 1 and (args.force or not raw_exists) and args.delay > 0:
+            time.sleep(args.delay)
     return 0
 
 
