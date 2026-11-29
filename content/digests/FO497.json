@@ -1,0 +1,94 @@
+{
+  "episode_no": 497,
+  "video_id": "sX6gEwH-SA4",
+  "title": "Khan Sir on India’s Reality, Government, Education System, Politics & Poverty | FO497 Raj Shamani",
+  "guest": "Khan Sir",
+  "published_at": "2026-04-16",
+  "duration_s": 3805,
+  "pillar": "world",
+  "takeaways": [
+    {
+      "text": "Deep inequality in India's education access keeps talented students locked out unless opportunity widens.",
+      "evidence": {
+        "video_id": "sX6gEwH-SA4",
+        "episode_no": 497,
+        "start_seconds": 5,
+        "source_span": "एजुकेशन सिस्टम में साफ पार्टीशन है। तो ये सारी चीजों की अपॉर्चुनिटी बढ़ाने की ज्यादा जरूरत है।",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "practitioner",
+        "speaker": "Khan Sir",
+        "recorded_on": "2026-04-16",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "AI will disrupt routine private-sector roles—practical upskilling matters urgently for Indian youth.",
+      "evidence": {
+        "video_id": "sX6gEwH-SA4",
+        "episode_no": 497,
+        "start_seconds": 336,
+        "source_span": "लेकिन एआई के आने की वजह से ना जो उन प्राइवेट जगहों पे नौकरी करते हैं वो भी चले जाएगी।",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "practitioner",
+        "speaker": "Khan Sir",
+        "recorded_on": "2026-04-16",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Making basic diagnostics affordable (even ₹25 ECGs) prevents families from skipping care until crisis hits.",
+      "evidence": {
+        "video_id": "sX6gEwH-SA4",
+        "episode_no": 497,
+        "start_seconds": 745,
+        "source_span": "हमारे ईसीजी जो होता है ना ₹25 में होता है। हार्ट का ईसीजी ₹25 में होता है।",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "personal_story",
+        "speaker": "Khan Sir",
+        "recorded_on": "2026-04-16",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "Support or share one verified low-cost educational/health resource in your community this week.",
+  "best_moments": [
+    {
+      "video_id": "sX6gEwH-SA4",
+      "episode_no": 497,
+      "start_seconds": 5,
+      "source_span": "एजुकेशन सिस्टम में साफ पार्टीशन है। तो ये सारी चीजों की अपॉर्चुनिटी बढ़ाने की ज्यादा जरूरत है।",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "practitioner",
+      "speaker": "Khan Sir",
+      "recorded_on": "2026-04-16",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "sX6gEwH-SA4",
+      "episode_no": 497,
+      "start_seconds": 336,
+      "source_span": "लेकिन एआई के आने की वजह से ना जो उन प्राइवेट जगहों पे नौकरी करते हैं वो भी चले जाएगी।",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "practitioner",
+      "speaker": "Khan Sir",
+      "recorded_on": "2026-04-16",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "You want Khan Sir's candid perspective on Indian education gaps, healthcare access, and AI job fears.",
+  "skip_if": "You want corporate leadership frameworks.",
+  "has_market_views": false,
+  "has_medical_content": false,
+  "fact_card_text": "FO497: Access to affordable education and healthcare changes real lives faster than empty political slogans.",
+  "last_reviewed": "2026-11-30"
+}

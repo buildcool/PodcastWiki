@@ -16,6 +16,9 @@ from pipeline.schema import (
     CategoriesConfig,
     EpisodeRecord,
     Evidence,
+    GoldenLine,
+    GuestJourney,
+    LearningTrack,
     Playbook,
     PublishedDigest,
     RawEpisode,
@@ -241,10 +244,12 @@ def validate_content_tree(content_dir: Path = CONTENT_DIR, check_raw: bool = Tru
 
     raw_by_id = load_raw_episodes() if check_raw else {}
 
+    playbook_slugs: set[str] = set()
     pb_dir = content_dir / "playbooks"
     if pb_dir.exists():
         for p in sorted(pb_dir.glob("*.json")):
             pb = Playbook.model_validate_json(p.read_text(encoding="utf-8"))
+            playbook_slugs.add(pb.slug)
             errs, warns = validate_playbook(pb, episodes_by_id, raw_by_id)
             errors.extend(errs)
             warnings.extend(warns)
@@ -256,6 +261,37 @@ def validate_content_tree(content_dir: Path = CONTENT_DIR, check_raw: bool = Tru
             errs, warns = validate_digest(dg, episodes_by_id, raw_by_id)
             errors.extend(errs)
             warnings.extend(warns)
+
+    vault_path = content_dir / "vault.json"
+    if vault_path.exists():
+        for idx, row in enumerate(json.loads(vault_path.read_text(encoding="utf-8"))):
+            gl = GoldenLine.model_validate(row)
+            errs, warns = validate_evidence_item(
+                gl.evidence, episodes_by_id, raw_by_id, f"vault[{idx}]({gl.id})", pillar=gl.pillar
+            )
+            errors.extend(errs)
+            warnings.extend(warns)
+            warnings.extend(lint_text_block(f"{gl.line} {gl.apply_today}", gl.pillar, f"vault[{idx}]({gl.id})"))
+
+    journeys_path = content_dir / "journeys.json"
+    if journeys_path.exists():
+        for idx, row in enumerate(json.loads(journeys_path.read_text(encoding="utf-8"))):
+            gj = GuestJourney.model_validate(row)
+            errs, warns = validate_evidence_item(
+                gj.evidence, episodes_by_id, raw_by_id, f"journeys[{idx}]({gj.id})", pillar=gj.pillar
+            )
+            errors.extend(errs)
+            warnings.extend(warns)
+
+    tracks_path = content_dir / "tracks.json"
+    if tracks_path.exists():
+        for idx, row in enumerate(json.loads(tracks_path.read_text(encoding="utf-8"))):
+            tr = LearningTrack.model_validate(row)
+            for s_idx, step in enumerate(tr.steps):
+                if playbook_slugs and step.playbook_slug not in playbook_slugs:
+                    errors.append(
+                        f"tracks[{idx}]({tr.slug}).steps[{s_idx}]: unknown playbook_slug '{step.playbook_slug}'"
+                    )
 
     return errors, warnings
 

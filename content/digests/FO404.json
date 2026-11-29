@@ -1,0 +1,94 @@
+{
+  "episode_no": 404,
+  "video_id": "8OgwKBiDu5w",
+  "title": "How to Use ChatGPT for Investment & Wealth Building – Wint Wealth | FO404 Raj Shamani",
+  "guest": "Wint Wealth (Ajinkya Kulkarni)",
+  "published_at": "2025-09-04",
+  "duration_s": 4415,
+  "pillar": "money",
+  "takeaways": [
+    {
+      "text": "Most first-time investors open demat accounts at market peaks with unrealistic quick-return expectations.",
+      "evidence": {
+        "video_id": "8OgwKBiDu5w",
+        "episode_no": 404,
+        "start_seconds": 6,
+        "source_span": "व्हाट्स द बिगेस्ट मिस्टेक जो फर्स्ट टाइम इन्वेस्टर्स करते हैं। दे स्टार्ट विद रॉन्ग एक्सपेक्टेशंस।",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "practitioner",
+        "speaker": "Wint Wealth (Ajinkya Kulkarni)",
+        "recorded_on": "2025-09-04",
+        "ages_fast": true,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Follow the exact Indian foundation order before investing: term insurance, health insurance, then emergency fund.",
+      "evidence": {
+        "video_id": "8OgwKBiDu5w",
+        "episode_no": 404,
+        "start_seconds": 800,
+        "source_span": "टर्म इंश्योरेंस ले लो हेल्थ इंश्योरेंस ले लो इमरजेंसी फंड कर लो",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "practitioner",
+        "speaker": "Wint Wealth (Ajinkya Kulkarni)",
+        "recorded_on": "2025-09-04",
+        "ages_fast": true,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Never chase whatever asset spiked 60% in the last two years expecting easy repeats.",
+      "evidence": {
+        "video_id": "8OgwKBiDu5w",
+        "episode_no": 404,
+        "start_seconds": 1446,
+        "source_span": "जस्ट बिकॉज़ समथिंग हैपेंड इन लास्ट टू इयर्स और विल हैपन नेक्स्ट टू इयर्स",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "practitioner",
+        "speaker": "Wint Wealth (Ajinkya Kulkarni)",
+        "recorded_on": "2025-09-04",
+        "ages_fast": true,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "Check off term insurance, health insurance, and 6-month emergency fund before risking money in volatile assets.",
+  "best_moments": [
+    {
+      "video_id": "8OgwKBiDu5w",
+      "episode_no": 404,
+      "start_seconds": 6,
+      "source_span": "व्हाट्स द बिगेस्ट मिस्टेक जो फर्स्ट टाइम इन्वेस्टर्स करते हैं। दे स्टार्ट विद रॉन्ग एक्सपेक्टेशंस।",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "practitioner",
+      "speaker": "Wint Wealth (Ajinkya Kulkarni)",
+      "recorded_on": "2025-09-04",
+      "ages_fast": true,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "8OgwKBiDu5w",
+      "episode_no": 404,
+      "start_seconds": 800,
+      "source_span": "टर्म इंश्योरेंस ले लो हेल्थ इंश्योरेंस ले लो इमरजेंसी फंड कर लो",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "practitioner",
+      "speaker": "Wint Wealth (Ajinkya Kulkarni)",
+      "recorded_on": "2025-09-04",
+      "ages_fast": true,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "You are about to invest your first ₹10k–₹1L and want the safe Indian order of operations first.",
+  "skip_if": "You are an institutional fixed-income trader.",
+  "has_market_views": true,
+  "has_medical_content": false,
+  "fact_card_text": "FO404: Before your first stock or bond—get term insurance, health insurance, and an emergency fund first.",
+  "last_reviewed": "2026-11-30"
+}

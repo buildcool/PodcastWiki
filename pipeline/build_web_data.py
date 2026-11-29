@@ -11,7 +11,16 @@ from pathlib import Path
 
 from pipeline.episodes import format_episode_code
 from pipeline.paths import CONTENT_DIR, WEB_DATA_DIR
-from pipeline.schema import CategoriesConfig, EpisodeRecord, Playbook, PublishedDigest, SafetyConfig
+from pipeline.schema import (
+    CategoriesConfig,
+    EpisodeRecord,
+    GoldenLine,
+    GuestJourney,
+    LearningTrack,
+    Playbook,
+    PublishedDigest,
+    SafetyConfig,
+)
 
 BOOT_BUDGET_GZIP_BYTES = 80 * 1024
 SEARCH_BUDGET_GZIP_BYTES = 250 * 1024
@@ -108,6 +117,24 @@ def build_web_data(content_dir: Path = CONTENT_DIR, out_dir: Path = WEB_DATA_DIR
         for dg in digests
     ]
 
+    vault_items: list[GoldenLine] = []
+    vault_path = content_dir / "vault.json"
+    if vault_path.exists():
+        vault_items = [GoldenLine.model_validate(r) for r in json.loads(vault_path.read_text(encoding="utf-8"))]
+    _write_json(out_dir / "vault.json", [v.model_dump(mode="json") for v in vault_items])
+
+    journey_items: list[GuestJourney] = []
+    journeys_path = content_dir / "journeys.json"
+    if journeys_path.exists():
+        journey_items = [GuestJourney.model_validate(r) for r in json.loads(journeys_path.read_text(encoding="utf-8"))]
+    _write_json(out_dir / "journeys.json", [j.model_dump(mode="json") for j in journey_items])
+
+    track_items: list[LearningTrack] = []
+    tracks_path = content_dir / "tracks.json"
+    if tracks_path.exists():
+        track_items = [LearningTrack.model_validate(r) for r in json.loads(tracks_path.read_text(encoding="utf-8"))]
+    _write_json(out_dir / "tracks.json", [t.model_dump(mode="json") for t in track_items])
+
     boot_payload = {
         "categories": categories.model_dump(mode="json"),
         "safety": safety.model_dump(mode="json"),
@@ -115,6 +142,9 @@ def build_web_data(content_dir: Path = CONTENT_DIR, out_dir: Path = WEB_DATA_DIR
         "latest_digests": digest_summaries[:6],
         "all_digests": digest_summaries,
         "episodes_count": len(episodes),
+        "vault_count": len(vault_items),
+        "journeys_count": len(journey_items),
+        "tracks_count": len(track_items),
     }
     boot_bytes = _write_json(out_dir / "boot.json", boot_payload)
     boot_gzip = _gzip_size(boot_bytes)

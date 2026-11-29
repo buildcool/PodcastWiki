@@ -1,0 +1,94 @@
+{
+  "episode_no": 525,
+  "video_id": "UVkmS2WTfFo",
+  "title": "Why Modern Dating Is Broken: AI Partners, Marriage & Love | Sandeep Das | FO525 Raj Shamani",
+  "guest": "Sandeep Das",
+  "published_at": "2026-06-20",
+  "duration_s": 9108,
+  "pillar": "relationships",
+  "takeaways": [
+    {
+      "text": "Societal expectations around income, beauty, and control create silent friction before couples even know each other.",
+      "evidence": {
+        "video_id": "UVkmS2WTfFo",
+        "episode_no": 525,
+        "start_seconds": 7,
+        "source_span": "इसको मेरी जरूरत नहीं है। मैं उसको कंट्रोल नहीं कर पाऊंगा। और ये एक वेल प्रूवन रिसर्च है।",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "practitioner",
+        "speaker": "Sandeep Das",
+        "recorded_on": "2026-06-20",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Conservative family expectations clash with modern independence unless boundaries and plans are communicated early.",
+      "evidence": {
+        "video_id": "UVkmS2WTfFo",
+        "episode_no": 525,
+        "start_seconds": 911,
+        "source_span": "उनकी ट्रेडिशनल सोच है कंजर्वेटिव है ट्रेडिशनल वैल्यू है",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "practitioner",
+        "speaker": "Sandeep Das",
+        "recorded_on": "2026-06-20",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Social media fuels unrealistic 'bare minimum' checklists while neglecting everyday emotional partnership.",
+      "evidence": {
+        "video_id": "UVkmS2WTfFo",
+        "episode_no": 525,
+        "start_seconds": 1622,
+        "source_span": "एक्सपेक्टेशंस अनरियलिस्टिक है हम कि एक्सपेक्टेशंस लोगों के अनरियलिस्टिक है।",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "practitioner",
+        "speaker": "Sandeep Das",
+        "recorded_on": "2026-06-20",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "Write down your 3 real non-negotiables vs 3 superficial demands before any marriage/relationship talk.",
+  "best_moments": [
+    {
+      "video_id": "UVkmS2WTfFo",
+      "episode_no": 525,
+      "start_seconds": 7,
+      "source_span": "इसको मेरी जरूरत नहीं है। मैं उसको कंट्रोल नहीं कर पाऊंगा। और ये एक वेल प्रूवन रिसर्च है।",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "practitioner",
+      "speaker": "Sandeep Das",
+      "recorded_on": "2026-06-20",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "UVkmS2WTfFo",
+      "episode_no": 525,
+      "start_seconds": 911,
+      "source_span": "उनकी ट्रेडिशनल सोच है कंजर्वेटिव है ट्रेडिशनल वैल्यू है",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "practitioner",
+      "speaker": "Sandeep Das",
+      "recorded_on": "2026-06-20",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "You are navigating marriage pressure, unrealistic modern dating expectations, or family tension.",
+  "skip_if": "You want light entertainment rather than candid sociology of modern Indian marriage.",
+  "has_market_views": false,
+  "has_medical_content": false,
+  "fact_card_text": "FO525: Unrealistic checklists and rigid traditional scripts both break modern relationships—align expectations early.",
+  "last_reviewed": "2026-11-30"
+}

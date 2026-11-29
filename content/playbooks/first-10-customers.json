@@ -1,0 +1,98 @@
+{
+  "slug": "first-10-customers",
+  "pillar": "own-work",
+  "subcategory": "First 10 customers",
+  "their_words_hinglish": "Product ready hai par pehle 10 paying customers aur pricing kaise set karun?",
+  "their_words_en": "How do I land my first 10 paying customers and price properly?",
+  "tags": ["#founder", "#20s", "#hinglish", "#english"],
+  "tonight": {
+    "type": "fill_script",
+    "title": "Do this tonight (10 min): Send a clear value-and-price check to 5 real buyers",
+    "inputs": [
+      {
+        "id": "target_buyer",
+        "label": "Exact customer type (e.g., D2C founders, clinic owners)",
+        "kind": "text",
+        "placeholder": "local dental clinics",
+        "default_value": "SME owners"
+      },
+      {
+        "id": "urgent_pain",
+        "label": "Urgent problem they already spend money trying to fix",
+        "kind": "text",
+        "placeholder": "missed follow-up leads from Instagram ads",
+        "default_value": "slow manual follow-ups costing paid leads"
+      },
+      {
+        "id": "pilot_price",
+        "label": "Clear pilot price (never say 'free forever')",
+        "kind": "text",
+        "placeholder": "₹4,999 one-time setup",
+        "default_value": "₹4,999 fixed pilot"
+      }
+    ],
+    "output_template": "",
+    "scripts": [
+      {
+        "tone": "polite",
+        "label": "Polite (research + pilot offer)",
+        "template": "Hi — I'm speaking with 10 {target_buyer} this week about {urgent_pain}. If I can set up a working fix in 5 days for a flat {pilot_price} (refunded if it doesn't save hours), would you be open to a 10-min walkthrough?"
+      },
+      {
+        "tone": "firm",
+        "label": "Firm (outcome-led close)",
+        "template": "Hi — {urgent_pain} quietly leaks revenue every week for {target_buyer}. We install a proven fix in 5 days at {pilot_price}. Want to lock one of 3 pilot slots this week?"
+      }
+    ],
+    "questions": [],
+    "bands": []
+  },
+  "if_then": "When I think about changing my pricing or features, I will ask 5 target buyers what they already pay for alternatives before touching my website.",
+  "why_it_happens": [
+    "Founders stall because they skip connecting 3 dots: the right customer, an urgent paying need, and a clear price point.",
+    "Building a repeatable marketing/outreach engine comes before hiring a sales team—marketing is the source.",
+    "Checking real buyer demand data (marketplace units sold, 3-star complaints) beats guessing from friends' compliments."
+  ],
+  "sprint": {
+    "day1": "Write your 3 dots on paper (buyer, urgent pain, price) and check real competitor pricing on Amazon/Justdial/LinkedIn.",
+    "day3": "Send the pilot message above to 10 target buyers and track exact objections word-for-word.",
+    "day7": "Close or refine based on real cash paid—compliments without money do not count as validation."
+  },
+  "dont_use_if": [
+    {
+      "condition": "You are discounting below cost indefinitely just to get vanity user counts",
+      "instead": "Know your unit economics from batch #1; a short pilot is fine only if normal pricing is profitable."
+    }
+  ],
+  "proof": [
+    {
+      "video_id": "m1DQx1_mweE",
+      "episode_no": 368,
+      "start_seconds": 5,
+      "source_span": "पहला हु इज द राइट कस्टमर। सेकंड कस्टमर वुड बी व्हाट इज अ नीड और डिजायर",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "practitioner",
+      "speaker": "Rajiv Talreja",
+      "recorded_on": "2025-06-14",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "KmZKA_DG4-0",
+      "episode_no": 592,
+      "start_seconds": 875,
+      "source_span": "Amazon is the best place to do a market research, right? Because there they show how much quantity is sold.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Udit Chawla",
+      "recorded_on": "2026-11-24",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "disagreements": [],
+  "fact_card_text": "FO368 & FO592: Connect 3 dots before building—right customer, urgent paid pain, and sustainable price.",
+  "last_reviewed": "2026-11-30"
+}

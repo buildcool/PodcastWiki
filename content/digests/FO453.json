@@ -1,0 +1,94 @@
+{
+  "episode_no": 453,
+  "video_id": "Xik34jh-doc",
+  "title": "Deepinder Goyal: Zomato, 10-Min Delivery, Founder Mindset & Business In India | FO453 Raj Shamani",
+  "guest": "Deepinder Goyal",
+  "published_at": "2026-01-03",
+  "duration_s": 16622,
+  "pillar": "own-work",
+  "takeaways": [
+    {
+      "text": "Severe childhood bullying and stammering didn't stop Deepinder from building—acceptance beat hiding.",
+      "evidence": {
+        "video_id": "Xik34jh-doc",
+        "episode_no": 453,
+        "start_seconds": 5,
+        "source_span": "बुली होता था बचपन में ऑल माय लाइफ। बुली फॉर व्हाट? छोटा है, काला है, स्टमर करता है।",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "personal_story",
+        "speaker": "Deepinder Goyal",
+        "recorded_on": "2026-01-03",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Stopping the fear of 'getting stuck mid-sentence' unlocked confidence to speak despite stammering.",
+      "evidence": {
+        "video_id": "Xik34jh-doc",
+        "episode_no": 453,
+        "start_seconds": 621,
+        "source_span": "मतलब अटक जाऊंगा। फाइनली तो वर्ड बाहर आएगा ही आएगा ना।",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "personal_story",
+        "speaker": "Deepinder Goyal",
+        "recorded_on": "2026-01-03",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Anyone claiming 100% of their success was pure grit is lying—timing and luck play a massive role.",
+      "evidence": {
+        "video_id": "Xik34jh-doc",
+        "episode_no": 453,
+        "start_seconds": 1191,
+        "source_span": "देयर इज लाइक अ ह्यूज एलिमेंट ऑफ़ लक इन इट या लाइक यू कांट डिसोसिएट लक फ्रॉम एनीबडी सक्सेस",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "personal_story",
+        "speaker": "Deepinder Goyal",
+        "recorded_on": "2026-01-03",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "Write down one insecurity holding you back from speaking or shipping—and ship one small thing anyway today.",
+  "best_moments": [
+    {
+      "video_id": "Xik34jh-doc",
+      "episode_no": 453,
+      "start_seconds": 5,
+      "source_span": "बुली होता था बचपन में ऑल माय लाइफ। बुली फॉर व्हाट? छोटा है, काला है, स्टमर करता है।",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "personal_story",
+      "speaker": "Deepinder Goyal",
+      "recorded_on": "2026-01-03",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "Xik34jh-doc",
+      "episode_no": 453,
+      "start_seconds": 621,
+      "source_span": "मतलब अटक जाऊंगा। फाइनली तो वर्ड बाहर आएगा ही आएगा ना।",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "personal_story",
+      "speaker": "Deepinder Goyal",
+      "recorded_on": "2026-01-03",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "You want Deepinder Goyal's unfiltered story on childhood insecurity, stammering, luck, and building Zomato.",
+  "skip_if": "You want a quick 10-minute summary without deep founder reflection.",
+  "has_market_views": false,
+  "has_medical_content": false,
+  "fact_card_text": "FO453: Even billionaire founders admit massive luck sits inside success—focus on staying curious and shipping despite insecurities.",
+  "last_reviewed": "2026-11-30"
+}

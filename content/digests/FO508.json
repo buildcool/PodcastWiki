@@ -1,0 +1,94 @@
+{
+  "episode_no": 508,
+  "video_id": "Zmz5gE9nJqY",
+  "title": "Inside The IIT Race: JEE, Placements & Future Of Engineering | Vishwa Mohan | FO508 Raj Shamani",
+  "guest": "Vishwa Mohan",
+  "published_at": "2026-05-12",
+  "duration_s": 6038,
+  "pillar": "career",
+  "takeaways": [
+    {
+      "text": "Most students choose engineering or medicine from childhood parental prompts rather than genuine curiosity.",
+      "evidence": {
+        "video_id": "Zmz5gE9nJqY",
+        "episode_no": 508,
+        "start_seconds": 210,
+        "source_span": "बनोगे कि इंजीनियर? तो मुझे शायद उस समय इंजीनियर वर्ड ज्यादा अच्छा लगा होगा।",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "personal_story",
+        "speaker": "Vishwa Mohan",
+        "recorded_on": "2026-05-12",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Right after landing a first salary, lifestyle EMIs (buying phones beyond monthly pay) trap young graduates.",
+      "evidence": {
+        "video_id": "Zmz5gE9nJqY",
+        "episode_no": 508,
+        "start_seconds": 1131,
+        "source_span": "लोगों की सैलरी शायद iPhone से कम है पर सबने iPhone लेके रखा हुआ है",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "practitioner",
+        "speaker": "Vishwa Mohan",
+        "recorded_on": "2026-05-12",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "With rapid AI releases transforming engineering, passive degree prestige matters far less than hands-on adaptability.",
+      "evidence": {
+        "video_id": "Zmz5gE9nJqY",
+        "episode_no": 508,
+        "start_seconds": 6,
+        "source_span": "वी हैव अगेन ऑन द स्टेप ऑफ समथिंग कॉल्ड एज अ एआई रिवॉल्यूशन।",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "practitioner",
+        "speaker": "Vishwa Mohan",
+        "recorded_on": "2026-05-12",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "Check whether your college/job learning relies on rote memory or building real projects nobody can automate.",
+  "best_moments": [
+    {
+      "video_id": "Zmz5gE9nJqY",
+      "episode_no": 508,
+      "start_seconds": 210,
+      "source_span": "बनोगे कि इंजीनियर? तो मुझे शायद उस समय इंजीनियर वर्ड ज्यादा अच्छा लगा होगा।",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "personal_story",
+      "speaker": "Vishwa Mohan",
+      "recorded_on": "2026-05-12",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "Zmz5gE9nJqY",
+      "episode_no": 508,
+      "start_seconds": 1131,
+      "source_span": "लोगों की सैलरी शायद iPhone से कम है पर सबने iPhone लेके रखा हुआ है",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "practitioner",
+      "speaker": "Vishwa Mohan",
+      "recorded_on": "2026-05-12",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "You are a student or engineer caught between JEE/coaching pressure, campus placements, and the AI shift.",
+  "skip_if": "You already left college 10 years ago and want senior exec advice.",
+  "has_market_views": false,
+  "has_medical_content": false,
+  "fact_card_text": "FO508: Don't jump straight from 'Crack the exam' to 'Live on EMI'—build real AI/engineering craft first.",
+  "last_reviewed": "2026-11-30"
+}

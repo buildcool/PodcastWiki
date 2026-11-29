@@ -196,6 +196,50 @@ class Playbook(BaseModel):
     last_reviewed: date
 
 
+class GoldenLine(BaseModel):
+    id: str
+    line: str = Field(min_length=12, max_length=240)
+    speaker: str
+    pillar: Pillar
+    mood: Literal["clarity", "courage", "money", "people"]
+    problem_tag: str
+    apply_today: str
+    works_best_when: str
+    trap_or_exception: str
+    evidence: Evidence
+
+
+class GuestJourney(BaseModel):
+    id: str
+    guest: str
+    role_company: str
+    pillar: Pillar
+    rock_bottom: str
+    ugly_mistake: str
+    inflection_point: str
+    luck_timing_factors: str
+    transferable_mechanics: str
+    operating_rule: str
+    evidence: Evidence
+
+
+class TrackStep(BaseModel):
+    title: str
+    playbook_slug: str
+    summary: str
+    minutes: int = Field(ge=1, le=15)
+
+
+class LearningTrack(BaseModel):
+    slug: str
+    title: str
+    hinglish_subtitle: str
+    bottleneck_label: str
+    pillar: ProblemPillar
+    total_minutes: int = Field(ge=3, le=60)
+    steps: list[TrackStep] = Field(min_length=2)
+
+
 class CategoryPillarConfig(BaseModel):
     slug: Pillar
     title: str

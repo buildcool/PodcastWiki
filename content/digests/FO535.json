@@ -1,0 +1,94 @@
+{
+  "episode_no": 535,
+  "video_id": "TrPEIepZGx8",
+  "title": "Top Investor's WARNING: End Of Middle Class Dreams & Loan Trap |Saurabh Mukherjea |FO535 Raj Shamani",
+  "guest": "Saurabh Mukherjea",
+  "published_at": "2026-07-14",
+  "duration_s": 6779,
+  "pillar": "money",
+  "takeaways": [
+    {
+      "text": "Only a tiny fraction of India's 150 crore population pays direct income tax while carrying heavy GST and tax loads.",
+      "evidence": {
+        "video_id": "TrPEIepZGx8",
+        "episode_no": 535,
+        "start_seconds": 6,
+        "source_span": "दीज़ 2 करोड़ पीपल आर सुपरेंट फॉर द नेशन। यह वाली जो आबादी है छोटी सी आबादी वी आर पेइंग 70%",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "research",
+        "speaker": "Saurabh Mukherjea",
+        "recorded_on": "2026-07-14",
+        "ages_fast": true,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Rising living costs plus easy EMIs are squeezing salaried middle-class households who delay saving.",
+      "evidence": {
+        "video_id": "TrPEIepZGx8",
+        "episode_no": 535,
+        "start_seconds": 350,
+        "source_span": "ब्रेक पॉइंट ऑन मिडिल क्लास कि मिडिल क्लास अब पैसे बना नहीं रहा है या बन नहीं पाएंगे।",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "practitioner",
+        "speaker": "Saurabh Mukherjea",
+        "recorded_on": "2026-07-14",
+        "ages_fast": true,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Just ~5 crore Indians file returns out of 150 crore—building personal financial resilience matters more than status.",
+      "evidence": {
+        "video_id": "TrPEIepZGx8",
+        "episode_no": 535,
+        "start_seconds": 1248,
+        "source_span": "इंडिया की आबादी 150 करोड़ 150 सीआर उनमें से 5 करोड़ लोग",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "research",
+        "speaker": "Saurabh Mukherjea",
+        "recorded_on": "2026-07-14",
+        "ages_fast": true,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "Calculate your total monthly EMI burden and commit to zero new lifestyle loans this quarter.",
+  "best_moments": [
+    {
+      "video_id": "TrPEIepZGx8",
+      "episode_no": 535,
+      "start_seconds": 6,
+      "source_span": "दीज़ 2 करोड़ पीपल आर सुपरेंट फॉर द नेशन। यह वाली जो आबादी है छोटी सी आबादी वी आर पेइंग 70%",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "research",
+      "speaker": "Saurabh Mukherjea",
+      "recorded_on": "2026-07-14",
+      "ages_fast": true,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "TrPEIepZGx8",
+      "episode_no": 535,
+      "start_seconds": 350,
+      "source_span": "ब्रेक पॉइंट ऑन मिडिल क्लास कि मिडिल क्लास अब पैसे बना नहीं रहा है या बन नहीं पाएंगे।",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "practitioner",
+      "speaker": "Saurabh Mukherjea",
+      "recorded_on": "2026-07-14",
+      "ages_fast": true,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "You feel squeezed as an Indian salaried taxpayer watching EMIs rise faster than real savings.",
+  "skip_if": "You want stock-picking tips.",
+  "has_market_views": true,
+  "has_medical_content": false,
+  "fact_card_text": "FO535: Only ~2 crore Indians pay income tax—don't drown yourself in EMIs trying to look middle-class rich.",
+  "last_reviewed": "2026-11-30"
+}

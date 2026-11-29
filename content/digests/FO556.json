@@ -1,0 +1,94 @@
+{
+  "episode_no": 556,
+  "video_id": "Y566_T-YlNQ",
+  "title": "Andrew Huberman: Become Mentally Dangerous With These Daily Habits | FO556 Raj Shamani",
+  "guest": "Andrew Huberman",
+  "published_at": "2026-09-01",
+  "duration_s": 10016,
+  "pillar": "health",
+  "takeaways": [
+    {
+      "text": "Protecting the final hour before sleep—and getting deep rest—is one of the highest-leverage daily habits.",
+      "evidence": {
+        "video_id": "Y566_T-YlNQ",
+        "episode_no": 556,
+        "start_seconds": 5,
+        "source_span": "The person that can turn their mind off in the final hour of their day and get the better deeper sleep",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "research",
+        "speaker": "Andrew Huberman",
+        "recorded_on": "2026-09-01",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Good night sleep starts in the morning: early alertness, daytime movement, and cutting late caffeine.",
+      "evidence": {
+        "video_id": "Y566_T-YlNQ",
+        "episode_no": 556,
+        "start_seconds": 1865,
+        "source_span": "high morning cortisol. Don't drink caffeine too late in the day. Get exercise at some point",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "research",
+        "speaker": "Andrew Huberman",
+        "recorded_on": "2026-09-01",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Hyper-competitive scrolling keeps the nervous system trapped in 'always-on' stress instead of recovery.",
+      "evidence": {
+        "video_id": "Y566_T-YlNQ",
+        "episode_no": 556,
+        "start_seconds": 1446,
+        "source_span": "They just don't know how to turn off.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "research",
+        "speaker": "Andrew Huberman",
+        "recorded_on": "2026-09-01",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "Set a strict caffeine cut-off 8–10 hours before sleep and dim screens in your final hour tonight.",
+  "best_moments": [
+    {
+      "video_id": "Y566_T-YlNQ",
+      "episode_no": 556,
+      "start_seconds": 5,
+      "source_span": "The person that can turn their mind off in the final hour of their day and get the better deeper sleep",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "research",
+      "speaker": "Andrew Huberman",
+      "recorded_on": "2026-09-01",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "Y566_T-YlNQ",
+      "episode_no": 556,
+      "start_seconds": 1865,
+      "source_span": "high morning cortisol. Don't drink caffeine too late in the day. Get exercise at some point",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "research",
+      "speaker": "Andrew Huberman",
+      "recorded_on": "2026-09-01",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "You struggle to turn your mind off at night, feel wired on social media, or need morning energy habits.",
+  "skip_if": "You want clinical medical diagnosis or prescription protocols.",
+  "has_market_views": false,
+  "has_medical_content": true,
+  "fact_card_text": "FO556: Get morning light/cortisol early, skip late caffeine, and learn to switch off your mind in the final hour before bed.",
+  "last_reviewed": "2026-11-30"
+}

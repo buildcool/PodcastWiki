@@ -1,0 +1,94 @@
+{
+  "episode_no": 419,
+  "video_id": "ixNpmM5FdlE",
+  "title": "How to Get Perfect Sleep: Hacks, Pillow, Mattress, Lights & Routine | Dr. Manvir | FO419 Raj Shamani",
+  "guest": "Dr. Manvir Bhatia",
+  "published_at": "2025-10-11",
+  "duration_s": 4896,
+  "pillar": "health",
+  "takeaways": [
+    {
+      "text": "Alcohol sedates you briefly, then shatters sleep architecture and worsens morning fatigue and snoring.",
+      "evidence": {
+        "video_id": "ixNpmM5FdlE",
+        "episode_no": 419,
+        "start_seconds": 6,
+        "source_span": "तो अल्कोहल की क्वांटिटी बढ़ती चली जाएगी। तो स्लीप एपनिया विल गेट इट मच वर्स्ट एंड मॉर्निंग में यू विल स्टार्ट फीलिंग वैरी फटी।",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "practitioner",
+        "speaker": "Dr. Manvir Bhatia",
+        "recorded_on": "2025-10-11",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Persistent loud snoring signals airway obstruction—don't brush it off as harmless if daytime exhaustion follows.",
+      "evidence": {
+        "video_id": "ixNpmM5FdlE",
+        "episode_no": 419,
+        "start_seconds": 426,
+        "source_span": "लेट्स टॉक अबाउट कंटीन्यूअस हां कंटिन्यूस कोई खर्राटे लेता है तो सुधर सकते हैं।",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "practitioner",
+        "speaker": "Dr. Manvir Bhatia",
+        "recorded_on": "2025-10-11",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Couples struggling with opposite sleep habits should solve temperature, snoring, and noise thoughtfully.",
+      "evidence": {
+        "video_id": "ixNpmM5FdlE",
+        "episode_no": 419,
+        "start_seconds": 1041,
+        "source_span": "लोग अलग-अलग कमरे में सो रहे हैं। एंड इट्स कॉल्ड स्लीप डिवोर्स।",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "practitioner",
+        "speaker": "Dr. Manvir Bhatia",
+        "recorded_on": "2025-10-11",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "Track how rested you feel 30 minutes after waking for 3 days and cut alcohol/heavy meals 3 hours before bed.",
+  "best_moments": [
+    {
+      "video_id": "ixNpmM5FdlE",
+      "episode_no": 419,
+      "start_seconds": 6,
+      "source_span": "तो अल्कोहल की क्वांटिटी बढ़ती चली जाएगी। तो स्लीप एपनिया विल गेट इट मच वर्स्ट एंड मॉर्निंग में यू विल स्टार्ट फीलिंग वैरी फटी।",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "practitioner",
+      "speaker": "Dr. Manvir Bhatia",
+      "recorded_on": "2025-10-11",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "ixNpmM5FdlE",
+      "episode_no": 419,
+      "start_seconds": 426,
+      "source_span": "लेट्स टॉक अबाउट कंटीन्यूअस हां कंटिन्यूस कोई खर्राटे लेता है तो सुधर सकते हैं।",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "practitioner",
+      "speaker": "Dr. Manvir Bhatia",
+      "recorded_on": "2025-10-11",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "You wake up exhausted, snore, rely on late drinks to fall asleep, or struggle with sleep quality.",
+  "skip_if": "You need individualized sleep-apnea medical testing (see a sleep specialist).",
+  "has_market_views": false,
+  "has_medical_content": true,
+  "fact_card_text": "FO419: Alcohol makes you pass out faster then fragments deep sleep—and chronic loud snoring needs proper medical evaluation.",
+  "last_reviewed": "2026-11-30"
+}

@@ -1,0 +1,94 @@
+{
+  "episode_no": 368,
+  "video_id": "m1DQx1_mweE",
+  "title": "Start Business With No Money In India & Business Secrets - Rajiv Talreja | FO368 Raj Shamani",
+  "guest": "Rajiv Talreja",
+  "published_at": "2025-06-14",
+  "duration_s": 5308,
+  "pillar": "own-work",
+  "takeaways": [
+    {
+      "text": "Businesses stall when they miss one of three dots: right customer, urgent need, and clear price point.",
+      "evidence": {
+        "video_id": "m1DQx1_mweE",
+        "episode_no": 368,
+        "start_seconds": 5,
+        "source_span": "पहला हु इज द राइट कस्टमर। सेकंड कस्टमर वुड बी व्हाट इज अ नीड और डिजायर",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "practitioner",
+        "speaker": "Rajiv Talreja",
+        "recorded_on": "2025-06-14",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "To move from survival to stability, build a repeatable marketing engine before hiring large sales teams.",
+      "evidence": {
+        "video_id": "m1DQx1_mweE",
+        "episode_no": 368,
+        "start_seconds": 810,
+        "source_span": "तो सर्वाइवल से अगर आपको स्टेबिलिटी तक पहुंचनी है तो आपको मार्केटिंग स्किल्स और मार्केटिंग इंजन बनाना पड़ेगा",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "practitioner",
+        "speaker": "Rajiv Talreja",
+        "recorded_on": "2025-06-14",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Leading a growing team requires a very different mindset from doing sales and delivery solo.",
+      "evidence": {
+        "video_id": "m1DQx1_mweE",
+        "episode_no": 368,
+        "start_seconds": 1066,
+        "source_span": "वेरी डिफरेंट फ्रॉम टेंपरामेंट रिक्वायर्ड टू मार्केट एंड सेल।",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "practitioner",
+        "speaker": "Rajiv Talreja",
+        "recorded_on": "2025-06-14",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "Write down your exact customer, their urgent need, and price point on one index card before spending ₹1 on ads.",
+  "best_moments": [
+    {
+      "video_id": "m1DQx1_mweE",
+      "episode_no": 368,
+      "start_seconds": 5,
+      "source_span": "पहला हु इज द राइट कस्टमर। सेकंड कस्टमर वुड बी व्हाट इज अ नीड और डिजायर",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "practitioner",
+      "speaker": "Rajiv Talreja",
+      "recorded_on": "2025-06-14",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "m1DQx1_mweE",
+      "episode_no": 368,
+      "start_seconds": 810,
+      "source_span": "तो सर्वाइवल से अगर आपको स्टेबिलिटी तक पहुंचनी है तो आपको मार्केटिंग स्किल्स और मार्केटिंग इंजन बनाना पड़ेगा",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "practitioner",
+      "speaker": "Rajiv Talreja",
+      "recorded_on": "2025-06-14",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "You want a practical Indian MSME checklist connecting right customer, real need, pricing, and marketing.",
+  "skip_if": "You want blitzscaling Silicon Valley VC theory.",
+  "has_market_views": false,
+  "has_medical_content": false,
+  "fact_card_text": "FO368: Connect 3 dots to make money: the right customer, an urgent need they pay for, and a sustainable price point.",
+  "last_reviewed": "2026-11-30"
+}

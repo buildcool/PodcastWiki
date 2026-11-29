@@ -1,0 +1,94 @@
+{
+  "episode_no": 520,
+  "video_id": "6FNRVY2vYXw",
+  "title": "Inside India's Bureaucracy: UPSC, IAS, Corruption & Political Power | Amit Kilhor |FO520 Raj Shamani",
+  "guest": "Amit Kilhor",
+  "published_at": "2026-06-09",
+  "duration_s": 5642,
+  "pillar": "career",
+  "takeaways": [
+    {
+      "text": "Coaching-industry marketing turns top exam rankers into celebrity billboards, distorting odds for millions of aspirants.",
+      "evidence": {
+        "video_id": "6FNRVY2vYXw",
+        "episode_no": 520,
+        "start_seconds": 5,
+        "source_span": "यूपीएससी का रिजल्ट आता है हर साल। उस दिन जितने कोचिंग इंस्टट्यूट्स हैं",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "personal_story",
+        "speaker": "Amit Kilhor",
+        "recorded_on": "2026-06-09",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Civil services sit inside legacy colonial structures—understand the real pressures before sacrificing 5 years blindly.",
+      "evidence": {
+        "video_id": "6FNRVY2vYXw",
+        "episode_no": 520,
+        "start_seconds": 172,
+        "source_span": "वी विल कीप द सिविल सर्विज क्योंकि अंग्रेजों ने बना रखी थी।",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "practitioner",
+        "speaker": "Amit Kilhor",
+        "recorded_on": "2026-06-09",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Ethical resilience in public systems must be built before stepping into high-discretion postings.",
+      "evidence": {
+        "video_id": "6FNRVY2vYXw",
+        "episode_no": 520,
+        "start_seconds": 1271,
+        "source_span": "थ्री मोस्ट बेसिक मोस्ट पॉपुलर वेज़ इससे करप्ट होते हैं",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "practitioner",
+        "speaker": "Amit Kilhor",
+        "recorded_on": "2026-06-09",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "If preparing for a competitive exam, write down your exact max attempt limit and backup skill plan today.",
+  "best_moments": [
+    {
+      "video_id": "6FNRVY2vYXw",
+      "episode_no": 520,
+      "start_seconds": 5,
+      "source_span": "यूपीएससी का रिजल्ट आता है हर साल। उस दिन जितने कोचिंग इंस्टट्यूट्स हैं",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "personal_story",
+      "speaker": "Amit Kilhor",
+      "recorded_on": "2026-06-09",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "6FNRVY2vYXw",
+      "episode_no": 520,
+      "start_seconds": 172,
+      "source_span": "वी विल कीप द सिविल सर्विज क्योंकि अंग्रेजों ने बना रखी थी।",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "practitioner",
+      "speaker": "Amit Kilhor",
+      "recorded_on": "2026-06-09",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "You are considering UPSC/IAS prep and want an insider look at the coaching hype and bureaucracy reality.",
+  "skip_if": "You are looking for UPSC syllabus notes or current-affairs coaching.",
+  "has_market_views": false,
+  "has_medical_content": false,
+  "fact_card_text": "FO520: Don't judge a career solely by coaching-ad glamour—understand the real daily system and set a hard attempt cap.",
+  "last_reviewed": "2026-11-30"
+}

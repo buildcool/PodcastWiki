@@ -1,0 +1,126 @@
+[
+  {
+    "slug": "money-mastery-20s",
+    "title": "Money Mastery in Your 20s",
+    "hinglish_subtitle": "Salary bachane se pehle ₹10k invest aur raise maangne tak",
+    "bottleneck_label": "I earn okay, save nothing, or fear investing",
+    "pillar": "money",
+    "total_minutes": 12,
+    "steps": [
+      {
+        "title": "Plug the month-end cashflow leak",
+        "playbook_slug": "broke-by-month-end",
+        "summary": "Calculate your exact salary-day auto-transfer and weekly UPI cap.",
+        "minutes": 3
+      },
+      {
+        "title": "Lock safety floor before your first ₹10k",
+        "playbook_slug": "first-10k-invested",
+        "summary": "Verify debt clearance, health cover, and 3-month emergency buffer first.",
+        "minutes": 3
+      },
+      {
+        "title": "Ask for a raise with measurable wins",
+        "playbook_slug": "salary-raise-negotiation",
+        "summary": "Send a clean polite or firm compensation message backed by real deliverables.",
+        "minutes": 3
+      },
+      {
+        "title": "Spot fraud calls & UPI traps in 90s",
+        "playbook_slug": "spot-fraud-calls-upi",
+        "summary": "Save 1930 and set your 2-minute hang-up rule for family safety.",
+        "minutes": 3
+      }
+    ]
+  },
+  {
+    "slug": "unignorable-presence",
+    "title": "Unignorable Communication & Influence",
+    "hinglish_subtitle": "Meetings mein suna jana aur difficult manager ko handle karna",
+    "bottleneck_label": "People talk over me or my manager blocks credit",
+    "pillar": "work-people",
+    "total_minutes": 12,
+    "steps": [
+      {
+        "title": "Command the room with posture & conclusion first",
+        "playbook_slug": "people-talk-over-me",
+        "summary": "Use calm openers, visible hands, and a 60-second voice check.",
+        "minutes": 4
+      },
+      {
+        "title": "Put work in writing with a difficult manager",
+        "playbook_slug": "manager-problems",
+        "summary": "Protect credit calmly and build outside leverage without ego fights.",
+        "minutes": 4
+      },
+      {
+        "title": "Negotiate compensation without freezing",
+        "playbook_slug": "salary-raise-negotiation",
+        "summary": "Use polite/firm scripts and anchor with clear market proof.",
+        "minutes": 4
+      }
+    ]
+  },
+  {
+    "slug": "zero-to-one-builder",
+    "title": "Zero-to-One Builder & First Customers",
+    "hinglish_subtitle": "Bina paise ke idea test karna aur pehle 10 paying buyers lana",
+    "bottleneck_label": "I want to start on my own with ₹0 capital",
+    "pillar": "own-work",
+    "total_minutes": 11,
+    "steps": [
+      {
+        "title": "Audit whether to stay or build a 90-day exit",
+        "playbook_slug": "should-i-quit-my-job",
+        "summary": "Never rage-quit without runway—score your career options cleanly.",
+        "minutes": 3
+      },
+      {
+        "title": "Sell a specific fix with ₹0 capital",
+        "playbook_slug": "start-with-zero-capital",
+        "summary": "Spot boring trust gaps and send problem-first outreach to 5 buyers.",
+        "minutes": 4
+      },
+      {
+        "title": "Land your first 10 paying customers",
+        "playbook_slug": "first-10-customers",
+        "summary": "Connect right buyer, urgent pain, and pilot price without discounting to zero.",
+        "minutes": 4
+      }
+    ]
+  },
+  {
+    "slug": "focus-sleep-resilience",
+    "title": "Rewiring Focus, Sleep & Resilience",
+    "hinglish_subtitle": "Overthinking, Reels addiction, aur poor sleep ko theek karna",
+    "bottleneck_label": "Always tired, scrolling Reels, or feeling behind",
+    "pillar": "mind",
+    "total_minutes": 12,
+    "steps": [
+      {
+        "title": "Break the 2 AM comparison spiral",
+        "playbook_slug": "i-feel-behind-everyone",
+        "summary": "Separate social media noise from one 5-second morning move.",
+        "minutes": 3
+      },
+      {
+        "title": "Stop phone & Reels attention tax",
+        "playbook_slug": "cant-focus-scrolling",
+        "summary": "Remove your phone from desk sight and wire an if-then study trigger.",
+        "minutes": 3
+      },
+      {
+        "title": "Fix deep sleep & daytime energy",
+        "playbook_slug": "sleep-and-fatigue",
+        "summary": "Morning light, early caffeine cutoff, and snoring red-flag audit.",
+        "minutes": 3
+      },
+      {
+        "title": "Read food labels honestly",
+        "playbook_slug": "read-food-labels-honestly",
+        "summary": "Flip packaged snacks and spot front-of-pack sugar marketing traps.",
+        "minutes": 3
+      }
+    ]
+  }
+]

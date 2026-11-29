@@ -1,0 +1,94 @@
+{
+  "episode_no": 583,
+  "video_id": "TjPPIf-M6KE",
+  "title": "Sam Altman On AI Revolution, Superintelligence & Future Of Humanity | FO583 Raj Shamani",
+  "guest": "Sam Altman",
+  "published_at": "2026-11-03",
+  "duration_s": 4080,
+  "pillar": "world",
+  "takeaways": [
+    {
+      "text": "When smart people around you disagree with your bet, treat it as expensive and unlikely—only proceed with deep conviction.",
+      "evidence": {
+        "video_id": "TjPPIf-M6KE",
+        "episode_no": 583,
+        "start_seconds": 1240,
+        "source_span": "when you're going to do it anyway, you should like view that as a expensive, unlikely to be right",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "personal_story",
+        "speaker": "Sam Altman",
+        "recorded_on": "2026-11-03",
+        "ages_fast": true,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "India's high optimism around AI creates a real builder advantage compared to overly cynical markets.",
+      "evidence": {
+        "video_id": "TjPPIf-M6KE",
+        "episode_no": 583,
+        "start_seconds": 515,
+        "source_span": "This sentiment of being pessimistic and optimist, it also reflects about you.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Sam Altman",
+        "recorded_on": "2026-11-03",
+        "ages_fast": true,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Scaling ideas early requires protecting long-term focus while still hearing honest pushback.",
+      "evidence": {
+        "video_id": "TjPPIf-M6KE",
+        "episode_no": 583,
+        "start_seconds": 7,
+        "source_span": "when we started off, I was just like, you know, I was like I had a very easy",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "personal_story",
+        "speaker": "Sam Altman",
+        "recorded_on": "2026-11-03",
+        "ages_fast": true,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "Write down one skill or project where AI turns a 5-person effort into your solo leverage.",
+  "best_moments": [
+    {
+      "video_id": "TjPPIf-M6KE",
+      "episode_no": 583,
+      "start_seconds": 1240,
+      "source_span": "when you're going to do it anyway, you should like view that as a expensive, unlikely to be right",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "personal_story",
+      "speaker": "Sam Altman",
+      "recorded_on": "2026-11-03",
+      "ages_fast": true,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "TjPPIf-M6KE",
+      "episode_no": 583,
+      "start_seconds": 515,
+      "source_span": "This sentiment of being pessimistic and optimist, it also reflects about you.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Sam Altman",
+      "recorded_on": "2026-11-03",
+      "ages_fast": true,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "You want Sam Altman's perspective on AI scaling, contrarian company bets, and India's AI optimism.",
+  "skip_if": "You want practical Indian personal-finance or workplace scripts.",
+  "has_market_views": false,
+  "has_medical_content": false,
+  "fact_card_text": "FO583: When smart peers think your bet is wrong, treat it as high-stakes—listen closely, then commit only with real conviction.",
+  "last_reviewed": "2026-11-30"
+}

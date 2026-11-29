@@ -1,0 +1,94 @@
+{
+  "episode_no": 455,
+  "video_id": "JOsrihef5gM",
+  "title": "Power of Office Politics, Salary Negotiation & Career Growth | Sandeep Das | FO455 Raj Shamani",
+  "guest": "Sandeep Das",
+  "published_at": "2026-01-08",
+  "duration_s": 8978,
+  "pillar": "work-people",
+  "takeaways": [
+    {
+      "text": "Consistent negotiators earn substantially more over their career purely by asking cleanly instead of accepting default offers.",
+      "evidence": {
+        "video_id": "JOsrihef5gM",
+        "episode_no": 455,
+        "start_seconds": 5,
+        "source_span": "जो लोग नेगोशिएट करते हैं कंसिस्टेंटली, दे मेक 25 टू 30% मोर मनी ओवर अ पीरियड ऑफ़ टाइम।",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "practitioner",
+        "speaker": "Sandeep Das",
+        "recorded_on": "2026-01-08",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Negotiation leverage comes from genuinely increasing your options before talking to HR or your manager.",
+      "evidence": {
+        "video_id": "JOsrihef5gM",
+        "episode_no": 455,
+        "start_seconds": 931,
+        "source_span": "आपको अपना लेवरेज बढ़ाना चाहिए। कैसे कर सकते हैं लेवरेज बढ़ाना? इज थ्रू इंक्रीजिंग योर ऑप्शंस।",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "practitioner",
+        "speaker": "Sandeep Das",
+        "recorded_on": "2026-01-08",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Human skills—sales, storytelling, negotiation, executive presence—keep you indispensable as technical tasks automate.",
+      "evidence": {
+        "video_id": "JOsrihef5gM",
+        "episode_no": 455,
+        "start_seconds": 1538,
+        "source_span": "ह्यूमन स्किल्स आर व्हाट जो आपका जॉब रखेगा और जो आपको टॉप तक लेके जाएगा।",
+        "source_lang": "hi",
+        "quote_type": "translated",
+        "claim_type": "research",
+        "speaker": "Sandeep Das",
+        "recorded_on": "2026-01-08",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "Before your next salary or HR call, create real optionality—never walk into a negotiation with zero alternatives.",
+  "best_moments": [
+    {
+      "video_id": "JOsrihef5gM",
+      "episode_no": 455,
+      "start_seconds": 5,
+      "source_span": "जो लोग नेगोशिएट करते हैं कंसिस्टेंटली, दे मेक 25 टू 30% मोर मनी ओवर अ पीरियड ऑफ़ टाइम।",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "practitioner",
+      "speaker": "Sandeep Das",
+      "recorded_on": "2026-01-08",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "JOsrihef5gM",
+      "episode_no": 455,
+      "start_seconds": 931,
+      "source_span": "आपको अपना लेवरेज बढ़ाना चाहिए। कैसे कर सकते हैं लेवरेज बढ़ाना? इज थ्रू इंक्रीजिंग योर ऑप्शंस।",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "practitioner",
+      "speaker": "Sandeep Das",
+      "recorded_on": "2026-01-08",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "You avoid negotiating your salary or feel powerless dealing with HR and senior managers.",
+  "skip_if": "You run a solo business with no corporate reporting structure.",
+  "has_market_views": false,
+  "has_medical_content": false,
+  "fact_card_text": "FO455: People who negotiate consistently earn 25–30% more over time. Build leverage by creating real options.",
+  "last_reviewed": "2026-11-30"
+}

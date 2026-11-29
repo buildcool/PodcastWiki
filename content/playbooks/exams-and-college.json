@@ -1,0 +1,76 @@
+{
+  "slug": "exams-and-college",
+  "pillar": "career",
+  "subcategory": "Exams (UPSC/JEE/NEET)",
+  "their_words_hinglish": "UPSC / JEE / NEET ya college drop — kitne attempt dun aur backup kya rakhun?",
+  "their_words_en": "Stuck on competitive exams or choosing a course/college?",
+  "tags": ["#student", "#20s", "#hinglish", "#english"],
+  "tonight": {
+    "type": "scorecard",
+    "title": "Do this tonight (10 min): Reality check for your exam attempts & backup plan",
+    "inputs": [],
+    "output_template": "",
+    "scripts": [],
+    "questions": [
+      "Did you pick this exam or degree out of genuine interest rather than childhood pressure or coaching ads?",
+      "Have you written down a strict maximum attempt limit (e.g., max 2 attempts) before pivoting?",
+      "Do you already have a concrete skill or degree path you can build if exam results don't go your way?",
+      "Are your mock scores measurably improving quarter over quarter rather than repeating the same plateau?",
+      "Are you protecting sleep and mental health instead of isolating yourself in a room for 14 hours?"
+    ],
+    "bands": [
+      "0-2 Yes: HIGH BURNOUT / DRIFT RISK — Set a strict attempt cap tonight and start building one parallel employable skill.",
+      "3 Yes: NEED CLEAR BOUNDARY — Put a firm date on your calendar for Plan B so years don't slip by silently.",
+      "4-5 Yes: GROUNDED PREP — Stay focused on daily execution without letting coaching hype distort your identity."
+    ]
+  },
+  "if_then": "When I finish my current exam cycle, I will review my score vs my written threshold on a fixed date—not keep adding 'just one more attempt' out of sunk-cost fear.",
+  "why_it_happens": [
+    "Coaching marketing highlights the top 0.1% rankers on billboards while hiding the years lost by millions without a backup.",
+    "Many students stay in engineering or civil-service prep purely from childhood family expectations ('engineer ya doctor') without testing curiosity.",
+    "With AI transforming entry-level jobs, real hands-on skills and problem-solving matter far more than passive exam labels."
+  ],
+  "sprint": {
+    "day1": "Write down your hard stop-date or max attempt number in your notebook and tell one trusted friend.",
+    "day3": "Spend 2 hours exploring one practical adjacent skill (coding projects, data, finance, design, or teaching).",
+    "day7": "Talk to one senior who cleared—and one person who pivoted happily—to escape the echo chamber."
+  },
+  "dont_use_if": [
+    {
+      "condition": "Exam stress is causing hopelessness, panic attacks, or thoughts of self-harm",
+      "instead": "An exam never defines your worth or life. Pause studying and call Tele-MANAS 14416 (free, 24x7) right away.",
+      "is_unsafe": true
+    }
+  ],
+  "proof": [
+    {
+      "video_id": "6FNRVY2vYXw",
+      "episode_no": 520,
+      "start_seconds": 5,
+      "source_span": "यूपीएससी का रिजल्ट आता है हर साल। उस दिन जितने कोचिंग इंस्टट्यूट्स हैं",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "personal_story",
+      "speaker": "Amit Kilhor",
+      "recorded_on": "2026-06-09",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "Zmz5gE9nJqY",
+      "episode_no": 508,
+      "start_seconds": 210,
+      "source_span": "बनोगे कि इंजीनियर? तो मुझे शायद उस समय इंजीनियर वर्ड ज्यादा अच्छा लगा होगा।",
+      "source_lang": "hi",
+      "quote_type": "translated",
+      "claim_type": "personal_story",
+      "speaker": "Vishwa Mohan",
+      "recorded_on": "2026-05-12",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "disagreements": [],
+  "fact_card_text": "FO520 & FO508: Don't lose 5 years to coaching hype—set a hard attempt cap and build one real skill alongside prep.",
+  "last_reviewed": "2026-11-30"
+}
