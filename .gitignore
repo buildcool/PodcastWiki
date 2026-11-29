@@ -14,10 +14,12 @@ __pycache__/
 node_modules/
 web/node_modules/
 web/dist/
+*.tsbuildinfo
 web/public/data/
 research/node_modules/
 research/package-lock.json
 dist/
+*.tsbuildinfo
 
 # Secrets & local handoff notes
 .env
