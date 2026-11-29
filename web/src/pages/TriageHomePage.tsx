@@ -342,6 +342,49 @@ export function TriageHomePage({ boot, focusSignal = 0 }: Props) {
             ))}
         </div>
       </section>
+
+      {/* Explore deeper (v2 destinations) */}
+      <section className="mt-10" aria-label="Explore deeper">
+        <h2 className="text-base font-bold text-stone-900">Go deeper</h2>
+        <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-3">
+          <Link
+            to="/tracks/"
+            className="rounded-2xl border border-stone-200 bg-white p-4 transition hover:border-amber-400"
+          >
+            <p className="text-xs font-bold uppercase text-amber-700">
+              {boot.tracks_count ?? 4} Curated Tracks
+            </p>
+            <p className="mt-1 text-sm font-bold text-stone-900">5-Minute Learning Tracks</p>
+            <p className="mt-1 text-xs text-stone-600">
+              Step-by-step sprints for money, voice, building, and focus.
+            </p>
+          </Link>
+          <Link
+            to="/vault/"
+            className="rounded-2xl border border-stone-200 bg-white p-4 transition hover:border-amber-400"
+          >
+            <p className="text-xs font-bold uppercase text-amber-700">
+              {boot.vault_count ?? 18}+ Lines
+            </p>
+            <p className="mt-1 text-sm font-bold text-stone-900">Golden Lines &amp; Mental Models</p>
+            <p className="mt-1 text-xs text-stone-600">
+              Sharp rules with exact &ldquo;works when&rdquo; and &ldquo;backfires when&rdquo; guardrails.
+            </p>
+          </Link>
+          <Link
+            to="/journeys/"
+            className="rounded-2xl border border-stone-200 bg-white p-4 transition hover:border-amber-400"
+          >
+            <p className="text-xs font-bold uppercase text-amber-700">
+              {boot.journeys_count ?? 10} Guest Stories
+            </p>
+            <p className="mt-1 text-sm font-bold text-stone-900">Guest Journey Matrix</p>
+            <p className="mt-1 text-xs text-stone-600">
+              Compare rock-bottom mistakes, timing luck, and repeatable ₹0 mechanics.
+            </p>
+          </Link>
+        </div>
+      </section>
     </div>
   )
 }

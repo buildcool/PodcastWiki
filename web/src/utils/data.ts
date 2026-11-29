@@ -1,4 +1,12 @@
-import type { BootPayload, Playbook, PublishedDigest, SearchDocument } from '../types/wiki'
+import type {
+  BootPayload,
+  GoldenLine,
+  GuestJourney,
+  LearningTrack,
+  Playbook,
+  PublishedDigest,
+  SearchDocument,
+} from '../types/wiki'
 
 const BASE = import.meta.env.BASE_URL.endsWith('/')
   ? import.meta.env.BASE_URL
@@ -6,6 +14,9 @@ const BASE = import.meta.env.BASE_URL.endsWith('/')
 
 let bootCache: BootPayload | null = null
 let searchCache: SearchDocument[] | null = null
+let vaultCache: GoldenLine[] | null = null
+let journeysCache: GuestJourney[] | null = null
+let tracksCache: LearningTrack[] | null = null
 const playbookCache = new Map<string, Playbook>()
 const digestCache = new Map<string, PublishedDigest>()
 
@@ -46,6 +57,27 @@ export async function loadDigest(code: string): Promise<PublishedDigest> {
   const dg = await fetchJson<PublishedDigest>(`data/digests/${normalized}.json`)
   digestCache.set(normalized, dg)
   return dg
+}
+
+export async function loadVault(): Promise<GoldenLine[]> {
+  if (!vaultCache) {
+    vaultCache = await fetchJson<GoldenLine[]>('data/vault.json')
+  }
+  return vaultCache
+}
+
+export async function loadJourneys(): Promise<GuestJourney[]> {
+  if (!journeysCache) {
+    journeysCache = await fetchJson<GuestJourney[]>('data/journeys.json')
+  }
+  return journeysCache
+}
+
+export async function loadTracks(): Promise<LearningTrack[]> {
+  if (!tracksCache) {
+    tracksCache = await fetchJson<LearningTrack[]>('data/tracks.json')
+  }
+  return tracksCache
 }
 
 export function formatDuration(seconds: number): string {

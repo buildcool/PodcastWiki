@@ -21,12 +21,21 @@ export function Navbar({ onOpenQuickSearch }: Props) {
           <span>PodcastWiki</span>
         </Link>
 
-        <nav className="flex items-center gap-1">
+        <nav className="no-scrollbar flex items-center gap-1 overflow-x-auto">
           <NavLink to="/" end className={linkClass}>
             Home
           </NavLink>
           <NavLink to="/pillars/" className={linkClass}>
             Problems
+          </NavLink>
+          <NavLink to="/tracks/" className={linkClass}>
+            Tracks
+          </NavLink>
+          <NavLink to="/vault/" className={linkClass}>
+            Vault
+          </NavLink>
+          <NavLink to="/journeys/" className={linkClass}>
+            Journeys
           </NavLink>
           <NavLink to="/this-week/" className={linkClass}>
             This week

@@ -186,6 +186,53 @@ export interface BootPayload {
   latest_digests: DigestSummary[]
   all_digests: DigestSummary[]
   episodes_count: number
+  vault_count?: number
+  journeys_count?: number
+  tracks_count?: number
+}
+
+export interface GoldenLine {
+  id: string
+  line: string
+  speaker: string
+  pillar: PillarSlug
+  mood: 'clarity' | 'courage' | 'money' | 'people'
+  problem_tag: string
+  apply_today: string
+  works_best_when: string
+  trap_or_exception: string
+  evidence: Evidence
+}
+
+export interface GuestJourney {
+  id: string
+  guest: string
+  role_company: string
+  pillar: PillarSlug
+  rock_bottom: string
+  ugly_mistake: string
+  inflection_point: string
+  luck_timing_factors: string
+  transferable_mechanics: string
+  operating_rule: string
+  evidence: Evidence
+}
+
+export interface TrackStep {
+  title: string
+  playbook_slug: string
+  summary: string
+  minutes: number
+}
+
+export interface LearningTrack {
+  slug: string
+  title: string
+  hinglish_subtitle: string
+  bottleneck_label: string
+  pillar: Exclude<PillarSlug, 'world'>
+  total_minutes: number
+  steps: TrackStep[]
 }
 
 export interface SearchDocument {

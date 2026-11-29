@@ -69,6 +69,39 @@ writeRouteShell('this-week', {
 })
 count++
 
+writeRouteShell('vault', {
+  title: 'Golden Lines & Mental Models Vault · PodcastWiki',
+  description: 'Sharp lines from Figuring Out with context boundaries and timestamp clips.',
+  ogImage: `${BASE_URL}/og/home.png`,
+})
+count++
+
+writeRouteShell('journeys', {
+  title: 'Guest Journey & Failure Matrix · PodcastWiki',
+  description: 'Compare real guest mistakes, timing luck, and repeatable mechanics side-by-side.',
+  ogImage: `${BASE_URL}/og/home.png`,
+})
+count++
+
+writeRouteShell('tracks', {
+  title: '5-Minute Curated Learning Tracks · PodcastWiki',
+  description: 'Pick your current bottleneck and complete a structured multi-episode sprint.',
+  ogImage: `${BASE_URL}/og/home.png`,
+})
+count++
+
+const tracksPath = path.join(DATA_DIR, 'tracks.json')
+if (fs.existsSync(tracksPath)) {
+  for (const tr of JSON.parse(fs.readFileSync(tracksPath, 'utf8'))) {
+    writeRouteShell(path.join('tracks', tr.slug), {
+      title: `${tr.title} · PodcastWiki`,
+      description: tr.hinglish_subtitle,
+      ogImage: `${BASE_URL}/og/home.png`,
+    })
+    count++
+  }
+}
+
 for (const pillar of boot.categories.pillars) {
   writeRouteShell(path.join('pillars', pillar.slug), {
     title: `${pillar.title} (${pillar.hinglish_label}) · PodcastWiki`,

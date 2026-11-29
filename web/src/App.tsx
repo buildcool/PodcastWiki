@@ -8,6 +8,9 @@ import { PillarsPage } from './pages/PillarsPage'
 import { PlaybookPage } from './pages/PlaybookPage'
 import { ThisWeekPage } from './pages/ThisWeekPage'
 import { EpisodeDigestPage } from './pages/EpisodeDigestPage'
+import { VaultPage } from './pages/VaultPage'
+import { JourneysPage } from './pages/JourneysPage'
+import { TracksPage } from './pages/TracksPage'
 
 function AppShell() {
   const navigate = useNavigate()
@@ -60,6 +63,10 @@ function AppShell() {
           <Route path="/pillars/" element={<PillarsPage boot={boot} />} />
           <Route path="/pillars/:slug/" element={<PillarsPage boot={boot} />} />
           <Route path="/playbooks/:slug/" element={<PlaybookPage boot={boot} />} />
+          <Route path="/tracks/" element={<TracksPage />} />
+          <Route path="/tracks/:slug/" element={<TracksPage />} />
+          <Route path="/vault/" element={<VaultPage boot={boot} />} />
+          <Route path="/journeys/" element={<JourneysPage boot={boot} />} />
           <Route path="/this-week/" element={<ThisWeekPage boot={boot} />} />
           <Route path="/episodes/:code/" element={<EpisodeDigestPage />} />
           <Route path="*" element={<TriageHomePage boot={boot} focusSignal={focusSignal} />} />
