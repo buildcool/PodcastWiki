@@ -1,0 +1,94 @@
+{
+  "episode_no": 591,
+  "video_id": "8C32XBcvfh8",
+  "title": "How Shadow Economy Shapes Trade, Politics, Money & Power | Mariana Van Zeller | FO591 Raj Shamani",
+  "guest": "Mariana Van Zeller",
+  "published_at": "2026-11-21",
+  "duration_s": 8800,
+  "pillar": "world",
+  "takeaways": [
+    {
+      "text": "Drug networks, global scam centers, and human trafficking are no longer separate—they reinforce one another.",
+      "evidence": {
+        "video_id": "8C32XBcvfh8",
+        "episode_no": 591,
+        "start_seconds": 0,
+        "source_span": "The biggest black markets out there right now are drug trafficking.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "research",
+        "speaker": "Mariana Van Zeller",
+        "recorded_on": "2026-11-21",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Fake medicines and counterfeit goods quietly enter everyday street supply chains without buyers realizing.",
+      "evidence": {
+        "video_id": "8C32XBcvfh8",
+        "episode_no": 591,
+        "start_seconds": 1386,
+        "source_span": "is buying on a regular day-to-day basis and they don't even realize that it's from black market?",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "research",
+        "speaker": "Mariana Van Zeller",
+        "recorded_on": "2026-11-21",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Understanding how organized scam networks recruit and trap workers helps ordinary users stay vigilant online.",
+      "evidence": {
+        "video_id": "8C32XBcvfh8",
+        "episode_no": 591,
+        "start_seconds": 1171,
+        "source_span": "You said human trafficking and then scams and then drugs. So let's start with human trafficking.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "research",
+        "speaker": "Mariana Van Zeller",
+        "recorded_on": "2026-11-21",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "Verify pharmacy sources and share scam-call awareness with older family members this week.",
+  "best_moments": [
+    {
+      "video_id": "8C32XBcvfh8",
+      "episode_no": 591,
+      "start_seconds": 0,
+      "source_span": "The biggest black markets out there right now are drug trafficking.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "research",
+      "speaker": "Mariana Van Zeller",
+      "recorded_on": "2026-11-21",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "8C32XBcvfh8",
+      "episode_no": 591,
+      "start_seconds": 1386,
+      "source_span": "is buying on a regular day-to-day basis and they don't even realize that it's from black market?",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "research",
+      "speaker": "Mariana Van Zeller",
+      "recorded_on": "2026-11-21",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "You want to understand how global black markets—drugs, scams, and trafficking—intersect with everyday life.",
+  "skip_if": "You prefer light personal development or business-building playbooks.",
+  "has_market_views": false,
+  "has_medical_content": false,
+  "fact_card_text": "FO591: Drugs, global scam centers, and human trafficking form interconnected multi-billion-dollar shadow economies.",
+  "last_reviewed": "2026-11-29"
+}

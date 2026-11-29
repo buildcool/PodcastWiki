@@ -204,6 +204,8 @@ def load_raw_episodes(raw_dir: Path = RAW_DIR) -> dict[str, RawEpisode]:
     if not raw_dir.exists():
         return raw_by_id
     for p in raw_dir.glob("*.json"):
+        if p.name == "channel_catalog.json":
+            continue
         raw_ep = RawEpisode.model_validate_json(p.read_text(encoding="utf-8"))
         raw_by_id[raw_ep.video_id] = raw_ep
     return raw_by_id

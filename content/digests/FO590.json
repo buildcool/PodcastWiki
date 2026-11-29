@@ -1,0 +1,94 @@
+{
+  "episode_no": 590,
+  "video_id": "8ETRd0mgWAI",
+  "title": "How Successful People Train Their Brain Differently | Dr. Daniel Amen | FO590 Raj Shamani",
+  "guest": "Dr. Daniel Amen",
+  "published_at": "2026-11-19",
+  "duration_s": 7008,
+  "pillar": "health",
+  "takeaways": [
+    {
+      "text": "Mental health operates across four connected circles: biological brain health, psychology, social environment, and meaning.",
+      "evidence": {
+        "video_id": "8ETRd0mgWAI",
+        "episode_no": 590,
+        "start_seconds": 721,
+        "source_span": "I always think of people in four big circles, that there's a biological circle.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Dr. Daniel Amen",
+        "recorded_on": "2026-11-19",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Even years of impulsive or angry patterns can improve when a person genuinely wants to heal their brain health.",
+      "evidence": {
+        "video_id": "8ETRd0mgWAI",
+        "episode_no": 590,
+        "start_seconds": 2076,
+        "source_span": "I mean, it depends if they want to change, right? You can't change people who don't want to.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Dr. Daniel Amen",
+        "recorded_on": "2026-11-19",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Drive, fearlessness, and risk-taking sit on a thin line—healthy frontal-lobe care channels ambition constructively.",
+      "evidence": {
+        "video_id": "8ETRd0mgWAI",
+        "episode_no": 590,
+        "start_seconds": 3011,
+        "source_span": "aggression, obsession, fearlessness, risk-taking behavior all of these things can make somebody an extraordinary person",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Dr. Daniel Amen",
+        "recorded_on": "2026-11-19",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "Audit your sleep, head-injury risk, and daily stress circle—book a clinician check if persistent mood issues remain.",
+  "best_moments": [
+    {
+      "video_id": "8ETRd0mgWAI",
+      "episode_no": 590,
+      "start_seconds": 721,
+      "source_span": "I always think of people in four big circles, that there's a biological circle.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Dr. Daniel Amen",
+      "recorded_on": "2026-11-19",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "8ETRd0mgWAI",
+      "episode_no": 590,
+      "start_seconds": 2076,
+      "source_span": "I mean, it depends if they want to change, right? You can't change people who don't want to.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Dr. Daniel Amen",
+      "recorded_on": "2026-11-19",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "You want to understand how brain health, biology, habits, and trauma shape impulse control and ambition.",
+  "skip_if": "You expect specific medical diagnoses or prescriptions from a podcast.",
+  "has_market_views": false,
+  "has_medical_content": true,
+  "fact_card_text": "FO590: Mental health spans four circles—biological, psychological, social, and spiritual. Change starts with brain care.",
+  "last_reviewed": "2026-11-29"
+}

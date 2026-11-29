@@ -1,0 +1,94 @@
+{
+  "episode_no": 593,
+  "video_id": "S3HBv7aFrjc",
+  "title": "What's Next For The World: Heatwaves, Water Crisis & Pollution | Sunita Narain | FO593 Raj Shamani",
+  "guest": "Sunita Narain",
+  "published_at": "2026-11-26",
+  "duration_s": 5518,
+  "pillar": "world",
+  "takeaways": [
+    {
+      "text": "Air pollution, water stress, and resource depletion are already showing up as immediate health costs for today's generation.",
+      "evidence": {
+        "video_id": "S3HBv7aFrjc",
+        "episode_no": 593,
+        "start_seconds": 190,
+        "source_span": "your resource depletion, particularly air pollution, your water pollution, your health impact of environment",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "research",
+        "speaker": "Sunita Narain",
+        "recorded_on": "2026-11-26",
+        "ages_fast": true,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Developing economies cannot rely on getting rich first and cleaning up later when water bodies are already polluted.",
+      "evidence": {
+        "video_id": "S3HBv7aFrjc",
+        "episode_no": 593,
+        "start_seconds": 1276,
+        "source_span": "comes at a cost of affluence which are polluting our water bodies. We don't have the resources to clean up.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Sunita Narain",
+        "recorded_on": "2026-11-26",
+        "ages_fast": true,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Repeated extreme weather events are turning environmental collapse into visible human migration.",
+      "evidence": {
+        "video_id": "S3HBv7aFrjc",
+        "episode_no": 593,
+        "start_seconds": 1776,
+        "source_span": "And we are beginning to see that in the world that people are now not being able to cope",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "research",
+        "speaker": "Sunita Narain",
+        "recorded_on": "2026-11-26",
+        "ages_fast": true,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "Read the air-quality and local water source report for your city this week to understand long-term livability.",
+  "best_moments": [
+    {
+      "video_id": "S3HBv7aFrjc",
+      "episode_no": 593,
+      "start_seconds": 190,
+      "source_span": "your resource depletion, particularly air pollution, your water pollution, your health impact of environment",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "research",
+      "speaker": "Sunita Narain",
+      "recorded_on": "2026-11-26",
+      "ages_fast": true,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "S3HBv7aFrjc",
+      "episode_no": 593,
+      "start_seconds": 1276,
+      "source_span": "comes at a cost of affluence which are polluting our water bodies. We don't have the resources to clean up.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Sunita Narain",
+      "recorded_on": "2026-11-26",
+      "ages_fast": true,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "You want a grounded Indian view on extreme weather, water stress, air pollution, and sustainable growth.",
+  "skip_if": "You want personal productivity or career advice.",
+  "has_market_views": false,
+  "has_medical_content": false,
+  "fact_card_text": "FO593: India cannot pollute first and clean up later—resource depletion hits current health and drives mass migration.",
+  "last_reviewed": "2026-11-29"
+}

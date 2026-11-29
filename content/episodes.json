@@ -1,5 +1,620 @@
 [
   {
+    "video_id": "Uz-T7r3uFW8",
+    "episode_no": 594,
+    "title": "The 3 Voice Techniques That Make People Listen to You | Roger Love | FO594 Raj Shamani",
+    "guest": "Roger Love",
+    "published_at": "2026-11-28",
+    "duration_s": 8958,
+    "caption_lang": "en",
+    "digest_status": "published",
+    "pillar": "work-people",
+    "chapters": [
+      {
+        "title": "Intro",
+        "start_seconds": 0,
+        "end_seconds": 178
+      },
+      {
+        "title": "Roger Love: How to Master Your Voice and Become a Powerful Communicator",
+        "start_seconds": 178,
+        "end_seconds": 289
+      },
+      {
+        "title": "What Your Voice Reveals About Your Personality",
+        "start_seconds": 289,
+        "end_seconds": 411
+      },
+      {
+        "title": "The 5 Elements of a Powerful Voice: Pitch, Pace, Tone, Melody & Volume",
+        "start_seconds": 411,
+        "end_seconds": 534
+      },
+      {
+        "title": "Why People Judge You Within One Second of Speaking",
+        "start_seconds": 534,
+        "end_seconds": 910
+      },
+      {
+        "title": "How to Control Your Speaking Speed, Tone & Vocal Habits",
+        "start_seconds": 910,
+        "end_seconds": 1486
+      },
+      {
+        "title": "Why Silence and Pauses Make You a Better Communicator",
+        "start_seconds": 1486,
+        "end_seconds": 1851
+      },
+      {
+        "title": "How to Build Confidence and Influence Through Your Voice",
+        "start_seconds": 1851,
+        "end_seconds": 2046
+      },
+      {
+        "title": "How AI Is Changing Human Communication",
+        "start_seconds": 2046,
+        "end_seconds": 2366
+      },
+      {
+        "title": "VQ Explained: Why Voice Intelligence Matters",
+        "start_seconds": 2366,
+        "end_seconds": 2802
+      },
+      {
+        "title": "How Childhood Shapes the Way You Speak",
+        "start_seconds": 2802,
+        "end_seconds": 2965
+      },
+      {
+        "title": "Deep vs. High Voice: Vocal Power, Chest, Middle & Head Voice",
+        "start_seconds": 2965,
+        "end_seconds": 3527
+      },
+      {
+        "title": "How to Sound Confident Without Being Arrogant",
+        "start_seconds": 3527,
+        "end_seconds": 3813
+      },
+      {
+        "title": "Can Your Voice Reveal Your Ego and Emotions?",
+        "start_seconds": 3813,
+        "end_seconds": 3954
+      },
+      {
+        "title": "How to Stop People From Interrupting You",
+        "start_seconds": 3954,
+        "end_seconds": 4131
+      },
+      {
+        "title": "The Truth About the 7-38-55 Communication Rule",
+        "start_seconds": 4131,
+        "end_seconds": 4318
+      },
+      {
+        "title": "Practical Exercises to Make Your Voice More Engaging",
+        "start_seconds": 4318,
+        "end_seconds": 4693
+      },
+      {
+        "title": "How to Use Pitch, Pace & Emotion to Become a Better Storyteller",
+        "start_seconds": 4693,
+        "end_seconds": 6137
+      },
+      {
+        "title": "How Roger Love Trained Hollywood's Biggest Stars",
+        "start_seconds": 6137,
+        "end_seconds": 7293
+      },
+      {
+        "title": "How to Be Globally Understood Without Losing Your Accent",
+        "start_seconds": 7293,
+        "end_seconds": 7919
+      },
+      {
+        "title": "Voice Training Exercises to Build Confidence and Expand Your Range",
+        "start_seconds": 7919,
+        "end_seconds": 8626
+      },
+      {
+        "title": "Raj Shamani & Team Try Roger Love's Voice Training",
+        "start_seconds": 8626,
+        "end_seconds": 8931
+      },
+      {
+        "title": "Outro",
+        "start_seconds": 8931,
+        "end_seconds": 8958
+      }
+    ]
+  },
+  {
+    "video_id": "S3HBv7aFrjc",
+    "episode_no": 593,
+    "title": "What's Next For The World: Heatwaves, Water Crisis & Pollution | Sunita Narain | FO593 Raj Shamani",
+    "guest": "Sunita Narain",
+    "published_at": "2026-11-26",
+    "duration_s": 5518,
+    "caption_lang": "en",
+    "digest_status": "published",
+    "pillar": "world",
+    "chapters": [
+      {
+        "title": "Intro",
+        "start_seconds": 0,
+        "end_seconds": 187
+      },
+      {
+        "title": "India's Biggest Environmental Challenges",
+        "start_seconds": 187,
+        "end_seconds": 304
+      },
+      {
+        "title": "Climate Change, Extreme Weather & Who Will Survive?",
+        "start_seconds": 304,
+        "end_seconds": 977
+      },
+      {
+        "title": "Economic Growth vs. Environmental Protection",
+        "start_seconds": 977,
+        "end_seconds": 1267
+      },
+      {
+        "title": "How India Can Grow Sustainably",
+        "start_seconds": 1267,
+        "end_seconds": 1538
+      },
+      {
+        "title": "Climate Change, Resource Collapse & Mass Migration",
+        "start_seconds": 1538,
+        "end_seconds": 1773
+      },
+      {
+        "title": "Why People Are Moving from Villages to Cities",
+        "start_seconds": 1773,
+        "end_seconds": 1920
+      },
+      {
+        "title": "Maharashtra's Employment Guarantee Scheme",
+        "start_seconds": 1920,
+        "end_seconds": 2133
+      },
+      {
+        "title": "Why India Faces Both Droughts and Extreme Rainfall",
+        "start_seconds": 2133,
+        "end_seconds": 2409
+      },
+      {
+        "title": "Why India Has Failed to Clean the Ganga and Yamuna",
+        "start_seconds": 2409,
+        "end_seconds": 2777
+      },
+      {
+        "title": "Corruption, Industry & India's Pollution Crisis",
+        "start_seconds": 2777,
+        "end_seconds": 3188
+      },
+      {
+        "title": "How Better Governance Can Transform Indian Cities",
+        "start_seconds": 3188,
+        "end_seconds": 3482
+      },
+      {
+        "title": "How Indore and Kochi Are Improving Urban Life",
+        "start_seconds": 3482,
+        "end_seconds": 3850
+      },
+      {
+        "title": "The ₹250 Crore Bribe: Her Experience",
+        "start_seconds": 3850,
+        "end_seconds": 3938
+      },
+      {
+        "title": "Super El Niño: Why 2026 Could Bring Extreme Weather",
+        "start_seconds": 3938,
+        "end_seconds": 4219
+      },
+      {
+        "title": "Fighting Climate Change Through Better Governance",
+        "start_seconds": 4219,
+        "end_seconds": 4377
+      },
+      {
+        "title": "Fixing Delhi's Air Pollution & Building Sustainable Cities",
+        "start_seconds": 4377,
+        "end_seconds": 4596
+      },
+      {
+        "title": "How Individuals Can Help Protect the Environment",
+        "start_seconds": 4596,
+        "end_seconds": 4722
+      },
+      {
+        "title": "Inside India's Tiger Conservation Mission",
+        "start_seconds": 4722,
+        "end_seconds": 5042
+      },
+      {
+        "title": "Why Tiger Conservation Must Benefit Local Communities",
+        "start_seconds": 5042,
+        "end_seconds": 5254
+      },
+      {
+        "title": "Why We Need to Protect Tigers and Wildlife",
+        "start_seconds": 5254,
+        "end_seconds": 5422
+      },
+      {
+        "title": "The Real Cost of Being an Environmentalist",
+        "start_seconds": 5422,
+        "end_seconds": 5490
+      },
+      {
+        "title": "Outro",
+        "start_seconds": 5490,
+        "end_seconds": 5518
+      }
+    ]
+  },
+  {
+    "video_id": "KmZKA_DG4-0",
+    "episode_no": 592,
+    "title": "How To Find Business Ideas, Identify Market Gaps & Make Money | Udit Chawla | FO592 Raj Shamani",
+    "guest": "Udit Chawla",
+    "published_at": "2026-11-24",
+    "duration_s": 5459,
+    "caption_lang": "en",
+    "digest_status": "published",
+    "pillar": "own-work",
+    "chapters": [
+      {
+        "title": "Intro",
+        "start_seconds": 0,
+        "end_seconds": 209
+      },
+      {
+        "title": "How to Build a Multi-Million Dollar Business From One Ingredient",
+        "start_seconds": 209,
+        "end_seconds": 534
+      },
+      {
+        "title": "The Two Ways to Build a Business: Compete or Create a New Category",
+        "start_seconds": 534,
+        "end_seconds": 662
+      },
+      {
+        "title": "How Western Brands Turn Indian Ingredients Into Global Businesses",
+        "start_seconds": 662,
+        "end_seconds": 746
+      },
+      {
+        "title": "Finding and Validating a Profitable Business Idea",
+        "start_seconds": 746,
+        "end_seconds": 868
+      },
+      {
+        "title": "How to Use Amazon to Research Market Demand",
+        "start_seconds": 868,
+        "end_seconds": 985
+      },
+      {
+        "title": "The 5 Phases of Building a Brand From Scratch",
+        "start_seconds": 985,
+        "end_seconds": 1411
+      },
+      {
+        "title": "Finding Business Opportunities Through Research, Patents & Untapped Ingredients",
+        "start_seconds": 1411,
+        "end_seconds": 1805
+      },
+      {
+        "title": "Sea Buckthorn: Turning an Undervalued Ingredient Into a Big Business",
+        "start_seconds": 1805,
+        "end_seconds": 2112
+      },
+      {
+        "title": "Finding Product Ideas Through Government Research & Market Gaps",
+        "start_seconds": 2112,
+        "end_seconds": 2423
+      },
+      {
+        "title": "The Research Behind a Multi-Million Dollar Ingredient Brand",
+        "start_seconds": 2423,
+        "end_seconds": 2822
+      },
+      {
+        "title": "Sea Buckthorn Explained: Benefits, Omega-7 & Product Potential",
+        "start_seconds": 2822,
+        "end_seconds": 3552
+      },
+      {
+        "title": "Sourcing Raw Materials, Working With Farmers & Scaling Production",
+        "start_seconds": 3552,
+        "end_seconds": 3919
+      },
+      {
+        "title": "Product Development, Legal Compliance & Launching Your Brand",
+        "start_seconds": 3919,
+        "end_seconds": 4346
+      },
+      {
+        "title": "Protecting Your Equity & Finding Your First 100 Customers",
+        "start_seconds": 4346,
+        "end_seconds": 4564
+      },
+      {
+        "title": "From Selling Juice for ₹30 to Building a Multi-Crore Business",
+        "start_seconds": 4564,
+        "end_seconds": 5048
+      },
+      {
+        "title": "Building a Category-Leading Brand Through Supply Chain & Innovation",
+        "start_seconds": 5048,
+        "end_seconds": 5256
+      },
+      {
+        "title": "The Next Big Ingredient Opportunity",
+        "start_seconds": 5256,
+        "end_seconds": 5380
+      },
+      {
+        "title": "One Business Advice Nobody Should Follow",
+        "start_seconds": 5380,
+        "end_seconds": 5432
+      },
+      {
+        "title": "Outro",
+        "start_seconds": 5432,
+        "end_seconds": 5459
+      }
+    ]
+  },
+  {
+    "video_id": "8C32XBcvfh8",
+    "episode_no": 591,
+    "title": "How Shadow Economy Shapes Trade, Politics, Money & Power | Mariana Van Zeller | FO591 Raj Shamani",
+    "guest": "Mariana Van Zeller",
+    "published_at": "2026-11-21",
+    "duration_s": 8800,
+    "caption_lang": "en",
+    "digest_status": "published",
+    "pillar": "world",
+    "chapters": [
+      {
+        "title": "Intro",
+        "start_seconds": 0,
+        "end_seconds": 208
+      },
+      {
+        "title": "Mariana van Zeller: Inside the World's Biggest Black Markets",
+        "start_seconds": 208,
+        "end_seconds": 460
+      },
+      {
+        "title": "How 9/11 Changed Her Career & Led Her to Investigative Journalism",
+        "start_seconds": 460,
+        "end_seconds": 627
+      },
+      {
+        "title": "Why She Moved to Syria & Began Investigating Black Markets",
+        "start_seconds": 627,
+        "end_seconds": 837
+      },
+      {
+        "title": "The 3 Biggest Black Markets: Drugs, Scams & Human Trafficking",
+        "start_seconds": 837,
+        "end_seconds": 1160
+      },
+      {
+        "title": "Inside the Global Scam Economy & Human Trafficking Networks",
+        "start_seconds": 1160,
+        "end_seconds": 1379
+      },
+      {
+        "title": "Fake Medicines, Drug Addiction & The Business of Illegal Drugs",
+        "start_seconds": 1379,
+        "end_seconds": 2031
+      },
+      {
+        "title": "Inside Mexico's Drug Cartels & A Secret Fentanyl Lab",
+        "start_seconds": 2031,
+        "end_seconds": 2893
+      },
+      {
+        "title": "America's Opioid Crisis & The Billion-Dollar Drug Trade",
+        "start_seconds": 2893,
+        "end_seconds": 4119
+      },
+      {
+        "title": "Inside Cartel USA: How American Distributors Work With Mexican Cartels",
+        "start_seconds": 4119,
+        "end_seconds": 5035
+      },
+      {
+        "title": "Where Do Billions in Criminal Profits Go? The Story of El Chapo",
+        "start_seconds": 5035,
+        "end_seconds": 5419
+      },
+      {
+        "title": "How She Gets Drug Lords, Criminals & Hitmen to Talk",
+        "start_seconds": 5419,
+        "end_seconds": 6326
+      },
+      {
+        "title": "Romance Scams: How Criminals Use Fake Identities to Steal Millions",
+        "start_seconds": 6326,
+        "end_seconds": 6610
+      },
+      {
+        "title": "Trapped in Niger: How a Military Coup Put Her Team in Danger",
+        "start_seconds": 6610,
+        "end_seconds": 7001
+      },
+      {
+        "title": "Inside Syria's Foreign Fighter Networks & The Rise of ISIS",
+        "start_seconds": 7001,
+        "end_seconds": 7630
+      },
+      {
+        "title": "Understanding Criminal Psychology & The Reality of Black Markets",
+        "start_seconds": 7630,
+        "end_seconds": 8364
+      },
+      {
+        "title": "Inside the Mind of a Contract Killer",
+        "start_seconds": 8364,
+        "end_seconds": 8505
+      },
+      {
+        "title": "The Personal Cost of Investigating the World's Most Dangerous Criminals",
+        "start_seconds": 8505,
+        "end_seconds": 8633
+      },
+      {
+        "title": "What's Next for Mariana van Zeller & The Hidden Third",
+        "start_seconds": 8633,
+        "end_seconds": 8667
+      },
+      {
+        "title": "One Advice No One Should Follow",
+        "start_seconds": 8667,
+        "end_seconds": 8759
+      },
+      {
+        "title": "Behind the Scenes",
+        "start_seconds": 8759,
+        "end_seconds": 8783
+      },
+      {
+        "title": "Outro",
+        "start_seconds": 8783,
+        "end_seconds": 8800
+      }
+    ]
+  },
+  {
+    "video_id": "8ETRd0mgWAI",
+    "episode_no": 590,
+    "title": "How Successful People Train Their Brain Differently | Dr. Daniel Amen | FO590 Raj Shamani",
+    "guest": "Dr. Daniel Amen",
+    "published_at": "2026-11-19",
+    "duration_s": 7008,
+    "caption_lang": "en",
+    "digest_status": "published",
+    "pillar": "health",
+    "chapters": [
+      {
+        "title": "Intro",
+        "start_seconds": 0,
+        "end_seconds": 237
+      },
+      {
+        "title": "Dr. Daniel Amen on Brain Health, Psychiatry & Changing Lives",
+        "start_seconds": 237,
+        "end_seconds": 452
+      },
+      {
+        "title": "What Brain Scans Reveal About Criminals, Violence & Impulsive Behaviour",
+        "start_seconds": 452,
+        "end_seconds": 711
+      },
+      {
+        "title": "The Four Circles of Mental Health & How the Brain Controls Impulses",
+        "start_seconds": 711,
+        "end_seconds": 1073
+      },
+      {
+        "title": "Parenting Mistakes That Can Harm a Child’s Developing Brain",
+        "start_seconds": 1073,
+        "end_seconds": 1438
+      },
+      {
+        "title": "Brain Reserve: How Pregnancy, Childhood & Lifestyle Shape the Brain",
+        "start_seconds": 1438,
+        "end_seconds": 1660
+      },
+      {
+        "title": "Trauma, Brain Recovery & Why People Respond Differently",
+        "start_seconds": 1660,
+        "end_seconds": 2066
+      },
+      {
+        "title": "The Daily Habit That Can Rewire Your Brain for Happiness",
+        "start_seconds": 2066,
+        "end_seconds": 2617
+      },
+      {
+        "title": "Japanese Walking, Exercise & the 11 Biggest Risks to Brain Health",
+        "start_seconds": 2617,
+        "end_seconds": 2984
+      },
+      {
+        "title": "Success, Obsession & Anxiety: High Performers vs. Criminals",
+        "start_seconds": 2984,
+        "end_seconds": 3760
+      },
+      {
+        "title": "The Immigrant Brain: Risk-Taking, Creativity & Building a New Life",
+        "start_seconds": 3760,
+        "end_seconds": 3933
+      },
+      {
+        "title": "Loneliness, Social Connection & the Importance of Relationships",
+        "start_seconds": 3933,
+        "end_seconds": 4117
+      },
+      {
+        "title": "Handling Rejection, Building Confidence & Changing Your Thinking",
+        "start_seconds": 4117,
+        "end_seconds": 4672
+      },
+      {
+        "title": "The Doom Loop: How Pain, Anger & Negative Thoughts Keep Us Stuck",
+        "start_seconds": 4672,
+        "end_seconds": 5009
+      },
+      {
+        "title": "Hope, Responsibility & the Power to Change Your Brain",
+        "start_seconds": 5009,
+        "end_seconds": 5464
+      },
+      {
+        "title": "What Olympic Athletes Can Teach Us About Brain Performance",
+        "start_seconds": 5464,
+        "end_seconds": 5785
+      },
+      {
+        "title": "Low Blood Sugar & Its Possible Link to Criminal Behaviour",
+        "start_seconds": 5785,
+        "end_seconds": 5936
+      },
+      {
+        "title": "Fame, Stress & the Impact of Digital Overload on the Brain",
+        "start_seconds": 5936,
+        "end_seconds": 6674
+      },
+      {
+        "title": "The Brain-Healthy Daily Routine: Positivity, Sleep & Coordination",
+        "start_seconds": 6674,
+        "end_seconds": 6910
+      },
+      {
+        "title": "One Advice No One Should Follow",
+        "start_seconds": 6910,
+        "end_seconds": 6943
+      },
+      {
+        "title": "The Most Extraordinary Thing You Want to Do Next",
+        "start_seconds": 6943,
+        "end_seconds": 6980
+      },
+      {
+        "title": "Outro",
+        "start_seconds": 6980,
+        "end_seconds": 7008
+      }
+    ]
+  },
+  {
     "video_id": "8ol3j7o1U7o",
     "episode_no": 589,
     "title": "Why AI Will Replace These Jobs: The Skills You Need Next | Sachin Puri | FO589 Raj Shamani",

@@ -1,0 +1,94 @@
+{
+  "episode_no": 594,
+  "video_id": "Uz-T7r3uFW8",
+  "title": "The 3 Voice Techniques That Make People Listen to You | Roger Love | FO594 Raj Shamani",
+  "guest": "Roger Love",
+  "published_at": "2026-11-28",
+  "duration_s": 8958,
+  "pillar": "work-people",
+  "takeaways": [
+    {
+      "text": "Communication is an emotional connection, not a word-based system—most smart professionals never train their voice once.",
+      "evidence": {
+        "video_id": "Uz-T7r3uFW8",
+        "episode_no": 594,
+        "start_seconds": 2206,
+        "source_span": "They've never worked on their voice. Never. And they have no confidence",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Roger Love",
+        "recorded_on": "2026-11-28",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Your voice breaks down into five controllable components: pitch, pace, tone, melody, and volume.",
+      "evidence": {
+        "video_id": "Uz-T7r3uFW8",
+        "episode_no": 594,
+        "start_seconds": 416,
+        "source_span": "I break voice into five components. That we can talk about and learn to control. The first one is pitch.",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Roger Love",
+        "recorded_on": "2026-11-28",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    },
+    {
+      "text": "Flat melody makes confident ideas sound sad or uncertain—varying pace and melody keeps listeners engaged.",
+      "evidence": {
+        "video_id": "Uz-T7r3uFW8",
+        "episode_no": 594,
+        "start_seconds": 912,
+        "source_span": "is your melody a good song or a bad song? Is it making you sound sad or happy?",
+        "source_lang": "en",
+        "quote_type": "verbatim",
+        "claim_type": "practitioner",
+        "speaker": "Roger Love",
+        "recorded_on": "2026-11-28",
+        "ages_fast": false,
+        "verification": "span_matched"
+      }
+    }
+  ],
+  "one_action": "Record a 45-second message today and listen back focusing only on pace and melody—not the words.",
+  "best_moments": [
+    {
+      "video_id": "Uz-T7r3uFW8",
+      "episode_no": 594,
+      "start_seconds": 2206,
+      "source_span": "They've never worked on their voice. Never. And they have no confidence",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Roger Love",
+      "recorded_on": "2026-11-28",
+      "ages_fast": false,
+      "verification": "span_matched"
+    },
+    {
+      "video_id": "Uz-T7r3uFW8",
+      "episode_no": 594,
+      "start_seconds": 416,
+      "source_span": "I break voice into five components. That we can talk about and learn to control. The first one is pitch.",
+      "source_lang": "en",
+      "quote_type": "verbatim",
+      "claim_type": "practitioner",
+      "speaker": "Roger Love",
+      "recorded_on": "2026-11-28",
+      "ages_fast": false,
+      "verification": "span_matched"
+    }
+  ],
+  "watch_if": "People misunderstand your tone, interrupt you, or your voice sounds nervous in key meetings.",
+  "skip_if": "You are looking for singing/vocal-performance scales rather than spoken presence.",
+  "has_market_views": false,
+  "has_medical_content": false,
+  "fact_card_text": "FO594: Communication is an emotional connection, not just words. Master 5 vocal levers: pitch, pace, tone, melody, volume.",
+  "last_reviewed": "2026-11-29"
+}
